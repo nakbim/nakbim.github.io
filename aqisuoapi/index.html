@@ -1,0 +1,886 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>阿奇索api接口_电商订单接口对接指南_开放平台开发文档</title>
+<meta name="description" content="阿奇索api接口官方介绍，提供电商订单同步、商品库存、物流查询等接口文档与对接案例，帮助开发者快速完成系统集成与自动化业务。">
+<meta name="keywords" content="阿奇索api接口,阿奇索接口文档,电商订单同步接口,开放平台对接">
+<meta name="author" content="阿奇索开放平台">
+<link rel="canonical" href="https://api.aqisuo.example/">
+<meta property="og:title" content="阿奇索api接口_电商订单接口对接指南_开放平台开发文档">
+<meta property="og:description" content="阿奇索api接口官方介绍，提供电商订单同步、商品库存、物流查询等接口文档与对接案例。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "阿奇索api接口开放平台",
+  "url": "https://api.aqisuo.example/",
+  "description": "阿奇索api接口开放平台，提供电商订单同步、商品库存、物流查询、售后处理等标准化接口服务。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "阿奇索开放平台",
+    "url": "https://api.aqisuo.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://api.aqisuo.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0f4bb8;
+  --brand-soft:#e8f0fe;
+  --accent:#00b39f;
+  --ink:#1a2233;
+  --ink-2:#44506a;
+  --ink-3:#7683a0;
+  --line:#dbe3f0;
+  --bg:#f6f9ff;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,111,235,.10);
+  --shadow-hv:0 14px 36px rgba(31,111,235,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand-dark);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.container{width:min(1180px,92%);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none;color:var(--brand-dark);}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .8rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;
+}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:9px;
+  font-size:.94rem;color:var(--ink-2);font-weight:600;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{
+  background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;
+}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:
+    radial-gradient(900px 380px at 12% -10%,rgba(0,179,159,.16),transparent 62%),
+    radial-gradient(900px 420px at 92% 0%,rgba(31,111,235,.20),transparent 60%),
+    linear-gradient(180deg,#f6f9ff,#eef4ff);
+  padding:4rem 0 3.4rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;}
+.hero h1{
+  font-size:clamp(1.75rem,3.4vw,2.6rem);line-height:1.3;margin:.4rem 0 1rem;
+  letter-spacing:-.5px;
+}
+.hero h1 span{color:var(--brand);}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  padding:.28rem .8rem;border-radius:99px;font-size:.8rem;font-weight:700;
+  letter-spacing:.4px;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:60ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28);}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);text-decoration:none;transform:translateY(-2px);}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;
+  box-shadow:var(--shadow);padding:1.2rem 1.3rem;
+}
+.code-head{
+  display:flex;align-items:center;gap:.45rem;font-size:.78rem;color:var(--ink-3);
+  margin-bottom:.7rem;font-weight:700;
+}
+.dot{width:9px;height:9px;border-radius:50%;background:#ff5f57;}
+.dot.y{background:#febc2e;}
+.dot.g{background:#28c840;}
+.code-block{
+  background:#0f1c33;color:#cfe0ff;border-radius:12px;padding:1rem 1.1rem;
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.8rem;
+  line-height:1.85;overflow-x:auto;margin:0;
+}
+.code-block .k{color:#7fd1ff;}
+.code-block .s{color:#8ee6a8;}
+.code-block .c{color:#6b7f9e;}
+
+/* ---------- Sections ---------- */
+section{padding:3.2rem 0;}
+.sec-head{max-width:720px;margin-bottom:1.8rem;}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.4vw,1.9rem);margin:.3rem 0 .6rem;letter-spacing:-.3px;
+}
+.sec-head p{color:var(--ink-2);margin:0;}
+.kicker{
+  color:var(--accent);font-weight:800;font-size:.78rem;letter-spacing:1.2px;
+  text-transform:uppercase;
+}
+
+/* Feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hv);border-color:#bcd3fb;}
+.card h3{font-size:1.05rem;margin:.2rem 0 .5rem;}
+.card p{color:var(--ink-2);font-size:.93rem;margin:0;}
+.icon-badge{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.15rem;font-weight:800;
+  margin-bottom:.8rem;
+}
+
+/* Interface list w/ filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;align-items:center;}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:99px;font-size:.85rem;font-weight:600;
+  cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-count{margin-left:auto;font-size:.82rem;color:var(--ink-3);}
+.api-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;}
+.api-card{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem;
+  display:flex;flex-direction:column;gap:.5rem;transition:.25s;
+}
+.api-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hv);border-color:#bcd3fb;}
+.api-card.hide{display:none;}
+.api-top{display:flex;justify-content:space-between;align-items:center;gap:.5rem;}
+.method{
+  font-size:.7rem;font-weight:800;padding:.16rem .55rem;border-radius:6px;
+  background:#e7f8f4;color:#08806f;letter-spacing:.5px;
+}
+.method.post{background:#fff1e0;color:#a35b00;}
+.api-name{font-weight:800;font-size:.98rem;margin:0;font-family:ui-monospace,Menlo,monospace;color:var(--brand-dark);}
+.api-card p{font-size:.86rem;color:var(--ink-2);margin:0;}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;transition:.25s;
+}
+.step:hover{box-shadow:var(--shadow-hv);transform:translateY(-4px);}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:var(--brand-soft);display:block;
+  -webkit-text-stroke:1px var(--brand);
+  color:transparent;
+}
+.step h3{font-size:1rem;margin:.4rem 0 .45rem;}
+.step p{font-size:.88rem;color:var(--ink-2);margin:0;}
+
+/* Case / article list */
+.article-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+}
+.article:hover{transform:translateY(-5px);box-shadow:var(--shadow-hv);border-color:#bcd3fb;}
+.article img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.article-body{padding:1.15rem 1.25rem 1.3rem;}
+.article-body h3{font-size:1.05rem;margin:.1rem 0 .5rem;line-height:1.5;}
+.article-body p{font-size:.9rem;color:var(--ink-2);margin:0 0 .8rem;}
+.tag{
+  display:inline-block;font-size:.72rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-soft);padding:.16rem .6rem;border-radius:6px;margin-bottom:.5rem;
+}
+.meta-row{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;font-size:.8rem;color:var(--ink-3);}
+.act-btn{
+  background:transparent;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:9px;padding:.32rem .72rem;font-size:.8rem;font-weight:600;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft);}
+.act-btn.liked{border-color:#e4572e;color:#c23c17;background:#fff2ec;}
+.act-btn.saved{border-color:var(--accent);color:#06806f;background:#e7f8f4;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem;max-width:900px;}
+.faq{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-btn{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-btn:hover{background:var(--brand-soft);}
+.faq-btn .arrow{color:var(--brand);font-size:1.1rem;transition:transform .25s;flex:0 0 auto;}
+.faq.open .arrow{transform:rotate(45deg);}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-panel p{padding:0 1.2rem 1.1rem;margin:0;color:var(--ink-2);font-size:.92rem;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#0f4bb8,#1f6feb 55%,#00b39f);
+  color:#fff;border-radius:20px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 18px 44px rgba(15,75,184,.28);
+}
+.cta h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .7rem;color:#fff;}
+.cta p{max-width:62ch;margin:0 auto 1.4rem;color:rgba(255,255,255,.9);}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 10px 22px rgba(0,0,0,.18);}
+.cta .btn-primary:hover{background:#eaf1ff;color:var(--brand-dark);}
+.cta .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.55);color:#fff;}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.25);color:#fff;}
+
+/* Comments */
+.comment-box{max-width:900px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;}
+.comment-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.8rem;
+  font-family:inherit;font-size:.92rem;resize:vertical;min-height:84px;color:var(--ink);
+}
+.comment-box textarea:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.15);}
+.comment-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.9rem;}
+.comment-list li{
+  border-left:3px solid var(--brand-soft);padding:.2rem 0 .2rem .9rem;
+  font-size:.9rem;color:var(--ink-2);
+}
+.comment-list strong{color:var(--ink);display:block;font-size:.88rem;}
+
+/* Footer */
+.site-footer{
+  background:#0f1c33;color:#b9c6dd;padding:2.8rem 0 1.4rem;margin-top:3rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.site-footer a{color:#b9c6dd;font-size:.88rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8595b0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(31,111,235,.35);opacity:0;pointer-events:none;
+  transition:.25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0f1c33;color:#fff;padding:.7rem 1.3rem;border-radius:99px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3,.api-grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+}
+@media (max-width:768px){
+  html{font-size:15px;}
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(15,28,51,.12);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px;}
+  .main-nav ul{flex-direction:column;padding:.6rem 5%;gap:.2rem;}
+  .main-nav a{padding:.75rem .9rem;}
+  .hero{padding:2.6rem 0 2.2rem;}
+  .article-list{grid-template-columns:1fr;}
+  section{padding:2.3rem 0;}
+  .filter-count{width:100%;margin-left:0;}
+}
+@media (max-width:520px){
+  .grid-3,.api-grid,.steps,.footer-grid{grid-template-columns:1fr;}
+  .cta{padding:2rem 1.2rem;border-radius:16px;}
+  .hero-actions .btn{width:100%;justify-content:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="logo-mark">阿</span>阿奇索api接口</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">接口概览</a></li>
+        <li><a href="#endpoints">接口目录</a></li>
+        <li><a href="#flow">接入流程</a></li>
+        <li><a href="#cases">对接案例</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系接入</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">开放平台 · 开发者文档</span>
+        <h1>阿奇索<span>api接口</span>：让电商业务系统与订单数据高效连通</h1>
+        <p class="lead">
+          阿奇索api接口面向自建商城、ERP、仓储系统与代运营团队，提供订单、商品、库存、物流、售后五大领域的标准化数据能力。
+          统一鉴权、统一返回结构、完整沙箱环境，帮助研发团队在三天内完成从联调到上线的全流程。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#endpoints">查看接口目录 →</a>
+          <a class="btn btn-ghost" href="#flow">了解接入流程</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="code-head">
+          <span class="dot"></span><span class="dot y"></span><span class="dot g"></span>
+          <span>request · 订单查询</span>
+        </div>
+<pre class="code-block"><span class="c"># 调用阿奇索api接口：查询近 24 小时订单</span>
+POST https://open.aqisuo.example/api/v2/orders
+<span class="k">X-App-Key</span>: <span class="s">your_app_key</span>
+<span class="k">X-Timestamp</span>: <span class="s">20261203101500</span>
+<span class="k">X-Sign</span>: <span class="s">a3f1c9…</span>
+
+{
+  <span class="k">"shop_id"</span>: <span class="s">"S100238"</span>,
+  <span class="k">"start_time"</span>: <span class="s">"2026-12-03 00:00:00"</span>,
+  <span class="k">"page_size"</span>: <span class="s">100</span>
+}
+
+<span class="c"># 返回：{"code":0,"data":{"total":1284,"list":[…]}}</span></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section id="overview">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Overview</span>
+        <h2>为什么选择阿奇索api接口</h2>
+        <p>从鉴权到限流、从字段规范到错误码体系，阿奇索api接口围绕“稳定、可读、易排错”三项原则设计，减少系统对接中反复沟通的成本。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge">±</div>
+          <h3>统一签名与鉴权</h3>
+          <p>全部阿奇索api接口采用一致的 AppKey + 时间戳 + HMAC 签名规则，一次封装即可复用，避免各接口协议不一致带来的维护负担。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">⇄</div>
+          <h3>增量同步机制</h3>
+          <p>通过游标与更新时间双通道拉取订单和库存变更，支持高并发场景下的幂等写入，降低全量扫描对数据库的压力。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">◎</div>
+          <h3>沙箱与回放</h3>
+          <p>提供独立沙箱地址与真实脱敏样本，可在不触碰生产数据的前提下验证异常分支，接口联调周期普遍缩短约 40%。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">⚡</div>
+          <h3>稳定限流策略</h3>
+          <p>按应用维度分配配额，并支持突发流量预警。所有阿奇索api接口响应头均返回剩余额度，便于前端与服务端自适应降速。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">✓</div>
+          <h3>清晰错误码</h3>
+          <p>错误码采用业务域 + 序号的分段设计，文档中给出触发条件与修复建议，定位问题不必再依赖模糊的“参数错误”提示。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">✎</div>
+          <h3>版本平滑演进</h3>
+          <p>接口路径自带版本号，字段新增保持向后兼容，废弃字段提前六个月公告，确保既有阿奇索api接口调用方无需仓促改造。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENDPOINTS -->
+  <section id="endpoints">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Endpoints</span>
+        <h2>阿奇索api接口目录与能力分类</h2>
+        <p>以下为开放平台当前稳定版本的核心接口。点击分类标签可快速筛选，便于按业务域查阅对接所需的阿奇索api接口说明。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="接口分类筛选">
+        <button class="chip active" data-filter="all">全部接口</button>
+        <button class="chip" data-filter="order">订单</button>
+        <button class="chip" data-filter="goods">商品</button>
+        <button class="chip" data-filter="stock">库存</button>
+        <button class="chip" data-filter="logistics">物流</button>
+        <button class="chip" data-filter="aftersale">售后</button>
+        <span class="filter-count" id="filterCount" aria-live="polite">共 12 个接口</span>
+      </div>
+
+      <div class="api-grid" id="apiGrid">
+        <article class="api-card" data-cat="order">
+          <div class="api-top"><span class="method">GET</span><span class="tag" style="margin:0">订单</span></div>
+          <h3 class="api-name">/api/v2/orders</h3>
+          <p>按时间范围、状态、店铺维度拉取订单列表，支持游标翻页与批量导出，是订单类阿奇索api接口中使用频率最高的一项。</p>
+        </article>
+        <article class="api-card" data-cat="order">
+          <div class="api-top"><span class="method">GET</span><span class="tag" style="margin:0">订单</span></div>
+          <h3 class="api-name">/api/v2/orders/{id}</h3>
+          <p>获取单笔订单完整详情，包含商品明细、优惠分摊、收货信息与支付流水，用于对账与客服查询场景。</p>
+        </article>
+        <article class="api-card" data-cat="order">
+          <div class="api-top"><span class="method post">POST</span><span class="tag" style="margin:0">订单</span></div>
+          <h3 class="api-name">/api/v2/orders/remark</h3>
+          <p>写入或更新订单备注与商家标记，支持结构化标签，便于仓储与客服系统共享处理进度。</p>
+        </article>
+        <article class="api-card" data-cat="goods">
+          <div class="api-top"><span class="method">GET</span><span class="tag" style="margin:0">商品</span></div>
+          <h3 class="api-name">/api/v2/items</h3>
+          <p>分页查询商品基础资料与销售属性，返回 SKU 编码、规格组合与价格区间，供中台统一建档。</p>
+        </article>
+        <article class="api-card" data-cat="goods">
+          <div class="api-top"><span class="method post">POST</span><span class="tag" style="margin:0">商品</span></div>
+          <h3 class="api-name">/api/v2/items/publish</h3>
+          <p>按标准模板创建商品并关联类目属性，支持草稿态保存，便于批量上新后的二次审核。</p>
+        </article>
+        <article class="api-card" data-cat="stock">
+          <div class="api-top"><span class="method">GET</span><span class="tag" style="margin:0">库存</span></div>
+          <h3 class="api-name">/api/v2/stocks</h3>
+          <p>批量读取仓内可用库存与锁定库存，返回差异数量，帮助补货策略及时感知缺货风险。</p>
+        </article>
+        <article class="api-card" data-cat="stock">
+          <div class="api-top"><span class="method post">POST</span><span class="tag" style="margin:0">库存</span></div>
+          <h3 class="api-name">/api/v2/stocks/sync</h3>
+          <p>以 SKU 为粒度写入库存变更量，支持幂等键防重复提交，适合多仓合并计算后的回写。</p>
+        </article>
+        <article class="api-card" data-cat="stock">
+          <div class="api-top"><span class="method">GET</span><span class="tag" style="margin:0">库存</span></div>
+          <h3 class="api-name">/api/v2/stocks/warehouses</h3>
+          <p>列出当前应用可访问的仓库清单与配送范围，用于仓储路由与就近发货规则配置。</p>
+        </article>
+        <article class="api-card" data-cat="logistics">
+          <div class="api-top"><span class="method">GET</span><span class="tag" style="margin:0">物流</span></div>
+          <h3 class="api-name">/api/v2/logistics/track</h3>
+          <p>查询运单轨迹节点与签收状态，返回承运商编码与时间戳，可直接驱动订单流转状态。</p>
+        </article>
+        <article class="api-card" data-cat="logistics">
+          <div class="api-top"><span class="method post">POST</span><span class="tag" style="margin:0">物流</span></div>
+          <h3 class="api-name">/api/v2/logistics/ship</h3>
+          <p>提交发货单并回传运单号，支持拆单发货与电子面单关联，是仓配对接的关键环节。</p>
+        </article>
+        <article class="api-card" data-cat="aftersale">
+          <div class="api-top"><span class="method">GET</span><span class="tag" style="margin:0">售后</span></div>
+          <h3 class="api-name">/api/v2/refunds</h3>
+          <p>获取退款退货申请列表与处理进度，包含原因分类与举证材料链接，支撑售后工单自动化。</p>
+        </article>
+        <article class="api-card" data-cat="aftersale">
+          <div class="api-top"><span class="method post">POST</span><span class="tag" style="margin:0">售后</span></div>
+          <h3 class="api-name">/api/v2/refunds/audit</h3>
+          <p>提交退款审核结论并填写处理意见，接口会校验当前状态流转合法性，避免越权操作。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLOW -->
+  <section id="flow">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Integration</span>
+        <h2>接入阿奇索api接口的四步流程</h2>
+        <p>从创建应用到灰度发布，每一步都有对应的自助工具与验证反馈，团队可按节奏推进而不是一次性投入。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>申请应用与密钥</h3>
+          <p>在开放平台控制台创建应用，填写用途说明与回调地址，系统即时下发 AppKey 与 AppSecret，并自动开启沙箱权限。</p>
+        </article>
+        <article class="step">
+          <h3>沙箱联调验证</h3>
+          <p>使用沙箱地址调用阿奇索api接口，结合在线调试器查看原始请求与响应，逐个确认字段映射与异常分支。</p>
+        </article>
+        <article class="step">
+          <h3>灰度流量切换</h3>
+          <p>按店铺维度逐步放量，并开启日志比对，对照生产数据与沙箱结果的差异，确认无误后再全量切换。</p>
+        </article>
+        <article class="step">
+          <h3>监控与告警上线</h3>
+          <p>配置成功率、耗时与配额三类告警阈值，接入消息通知；接口异常时依据错误码与追踪号快速定位责任方。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section id="cases">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Cases &amp; Notes</span>
+        <h2>阿奇索api接口对接实践与经验笔记</h2>
+        <p>来自不同规模团队的落地记录，涵盖高并发拉单、多仓库存回写与售后自动化等典型场景，供对接前参考。</p>
+      </div>
+
+      <div class="article-list">
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=60" alt="开发者在双屏前调试阿奇索api接口订单同步逻辑">
+          <div class="article-body">
+            <span class="tag">订单同步</span>
+            <h3>日单量 20 万：用游标分页替代时间戳拉取</h3>
+            <p>某自建商城改造前采用时间戳轮询，大促期间频繁出现重复单据。切换阿奇索api接口的游标模式并加入幂等键后，重复率降至接近零，同步延迟稳定在 10 秒内。</p>
+            <div class="meta-row">
+              <button class="act-btn like-btn" type="button" data-base="128">👍 有用 <span class="num">128</span></button>
+              <button class="act-btn save-btn" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?auto=format&fit=crop&w=900&q=60" alt="仓储货架与扫描设备配合阿奇索api接口库存回写">
+          <div class="article-body">
+            <span class="tag">库存回写</span>
+            <h3>多仓合并计算后，库存回写的幂等设计</h3>
+            <p>仓配团队需要在三处仓库合并可用量后统一回写，若网络抖动重发，极易造成库存虚增。对接阿奇索api接口时以业务单号作为幂等键，并记录每次变更快照，问题可追溯到具体批次。</p>
+            <div class="meta-row">
+              <button class="act-btn like-btn" type="button" data-base="96">👍 有用 <span class="num">96</span></button>
+              <button class="act-btn save-btn" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=900&q=60" alt="物流包裹与运单号表面，对应阿奇索api接口物流轨迹查询">
+          <div class="article-body">
+            <span class="tag">物流对接</span>
+            <h3>拆单发货场景下的运单聚合策略</h3>
+            <p>一笔订单分布在多个包裹时，物流轨迹接口需要按运单维度聚合展示。实践建议先用发货接口拿到运单列表，再批量查询阿奇索api接口轨迹，最后合并为统一签收状态对外呈现。</p>
+            <div class="meta-row">
+              <button class="act-btn like-btn" type="button" data-base="74">👍 有用 <span class="num">74</span></button>
+              <button class="act-btn save-btn" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=900&q=60" alt="客服团队在电脑前处理退款审核，对应阿奇索api接口售后流程">
+          <div class="article-body">
+            <span class="tag">售后自动化</span>
+            <h3>售后工单从人工审核走向规则驱动</h3>
+            <p>客服团队将退款原因、金额区间与历史行为作为规则维度，通过阿奇索api接口自动拉取申请并给出初审结论，人工只需处理规则命中的例外单据，平均处理时长压缩到原来的三分之一。</p>
+            <div class="meta-row">
+              <button class="act-btn like-btn" type="button" data-base="61">👍 有用 <span class="num">61</span></button>
+              <button class="act-btn save-btn" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>阿奇索api接口常见问题</h2>
+        <p>汇总对接过程中咨询频率较高的疑问，覆盖鉴权、限流、数据一致性与沙箱使用等方面。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq">
+          <button class="faq-btn" type="button">签名校验失败通常是什么原因？<span class="arrow">+</span></button>
+          <div class="faq-panel"><p>多数情况是时间戳超出允许偏差窗口，或参与签名的参数未按字典序排序。请检查 AppSecret 是否混入首尾空格，并确认时间戳采用东八区时间。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" type="button">调用阿奇索api接口触发限流后应如何处理？<span class="arrow">+</span></button>
+          <div class="faq-panel"><p>响应头会返回剩余额度与重置时间。建议在客户端实现指数退避重试，并将非实时任务放入队列削峰，避免持续重试导致配额快速耗尽。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" type="button">订单数据出现延迟应该如何排查？<span class="arrow">+</span></button>
+          <div class="faq-panel"><p>先比对拉取窗口是否覆盖了订单更新时间，其次检查游标是否被正确持久化。若发现某批数据反复返回，需要确认幂等写入逻辑是否导致跳过。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" type="button">沙箱数据与生产数据可以互通吗？<span class="arrow">+</span></button>
+          <div class="faq-panel"><p>两者完全隔离，沙箱调用不会影响生产订单与库存。切换环境时只需替换域名与密钥，接口路径与字段结构保持一致。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" type="button">接口字段新增会影响已有对接吗？<span class="arrow">+</span></button>
+          <div class="faq-panel"><p>新增字段默认向后兼容，调用方可选择忽略。若需要变更既有字段含义，会通过版本号升级并提前公告，不影响旧版本调用的稳定性。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA + COMMENT -->
+  <section id="contact">
+    <div class="container">
+      <div class="cta">
+        <h2>开始对接阿奇索api接口</h2>
+        <p>创建应用后即可获得沙箱密钥与在线调试入口。技术对接过程中如遇到协议细节或字段含义疑问，可通过开发者支持渠道获得反馈。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="#endpoints">查看接口目录</a>
+          <button class="btn btn-ghost" type="button" id="copyBtn">复制本页链接</button>
+        </div>
+      </div>
+
+      <div class="comment-box" style="margin-top:2rem">
+        <h3 style="margin:0 0 .4rem;font-size:1.05rem">开发者留言</h3>
+        <p style="color:var(--ink-2);font-size:.9rem;margin:0 0 .9rem">分享你在使用阿奇索api接口过程中的问题与建议，内容将在本地即时展示。</p>
+        <label for="commentInput" style="display:block;font-size:.85rem;color:var(--ink-3);margin-bottom:.4rem">留言内容</label>
+        <textarea id="commentInput" placeholder="例如：订单游标分页在跨天时是否需要重置？"></textarea>
+        <div style="margin-top:.8rem">
+          <button class="btn btn-primary" type="button" id="commentBtn">提交留言</button>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li><strong>李工 · 自建商城</strong>游标分页在零点附近确实需要注意窗口对齐，建议以订单更新时间为准。</li>
+          <li><strong>陈同学 · ERP 实施</strong>库存回写接口的幂等键设计很实用，重试时不再担心虚增。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>阿奇索api接口</h4>
+        <p style="font-size:.88rem;color:#9fb0cb;margin:0">开放平台以标准化接口连接电商系统与业务中台，围绕订单、商品、库存、物流与售后提供稳定的数据服务，助力团队把精力投入到业务本身。</p>
+      </div>
+      <div>
+        <h4>接口导航</h4>
+        <ul>
+          <li><a href="#overview">接口概览</a></li>
+          <li><a href="#endpoints">接口目录</a></li>
+          <li><a href="#flow">接入流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>实践内容</h4>
+        <ul>
+          <li><a href="#cases">对接案例</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">开发者留言</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>接入支持</h4>
+        <ul>
+          <li><a href="#contact">技术对接咨询</a></li>
+          <li><a href="#endpoints">沙箱环境说明</a></li>
+          <li><a href="#faq">限流与配额</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 阿奇索开放平台 · 阿奇索api接口文档中心</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 2. 接口目录筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#apiGrid .api-card');
+  var filterCount = document.getElementById('filterCount');
+  function applyFilter(cat){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all' || card.dataset.cat === cat);
+      card.classList.toggle('hide', !match);
+      if(match) visible++;
+    });
+    filterCount.textContent = '共 ' + visible + ' 个接口';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.dataset.filter);
+    });
+  });
+
+  /* 3. 点赞与收藏状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.dataset.base, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+      btn.firstChild.textContent = liked ? '👍 已点赞 ' : '👍 有用 ';
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '🔖 已收藏' : '🔖 收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* 4. FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faq = btn.parentElement;
+      var panel = faq.querySelector('.faq-panel');
+      var isOpen = faq.classList.toggle('open');
+      panel.style.maxHeight = isOpen ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 5. 留言提交反馈 */
+  var commentBtn = document.getElementById('commentBtn');
+  var commentInput = document.getElementById('commentInput');
+  var commentList = document.getElementById('commentList');
+  commentBtn.addEventListener('click', function(){
+    var text = commentInput.value.trim();
+    if(!text){
+      showToast('请先输入留言内容');
+      commentInput.focus();
+      return;
+    }
+    var li = document.createElement('li');
+    var strong = document.createElement('strong');
+    strong.textContent = '访客 · 刚刚';
+    li.appendChild(strong);
+    li.appendChild(document.createTextNode(text));
+    commentList.insertBefore(li, commentList.firstChild);
+    commentInput.value = '';
+    showToast('留言已发布');
+  });
+
+  /* 6. 复制链接 Toast */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* 7. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 8. 导航高亮 */
+  var sections = ['overview','endpoints','flow','cases','faq','contact'];
+  var navLinks = document.querySelectorAll('.main-nav a');
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) obs.observe(el);
+    });
+  }
+
+  /* Toast 工具 */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+})();
+</script>
+</body>
+</html>
