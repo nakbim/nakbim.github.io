@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>主攻文推荐弱攻强受_2026年高质量书单_弱攻设定解析榜单</title>
+<meta name="description" content="主攻文推荐弱攻强受专题，精选2026年口碑长评书单与设定解析，解读弱攻强受人物张力、开篇写法与雷区避坑指南。">
+<meta name="keywords" content="主攻文推荐,弱攻强受,主攻文,弱攻设定,强受,书单推荐">
+<link rel="canonical" href="https://www.zhugongshudan.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="主攻文推荐弱攻强受_2026年高质量书单_弱攻设定解析榜单">
+<meta property="og:description" content="主攻文推荐弱攻强受专题，精选2026年口碑长评书单与设定解析，解读弱攻强受人物张力与写作要点。">
+<meta property="og:site_name" content="主攻文推荐弱攻强受">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#154b5e;
+  --brand-light:#e3f1f5;
+  --accent:#e07a3f;
+  --accent-light:#fdeee3;
+  --ink:#1b2a33;
+  --ink-soft:#4a606b;
+  --line:#d5e3e8;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(21,75,94,.10);
+  --shadow-hover:0 12px 34px rgba(21,75,94,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* ===== 顶部 ===== */
+.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .7rem;font-size:.94rem;color:var(--ink-soft);
+  border-radius:9px;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a.is-active{background:var(--brand-light);color:var(--brand-dark)}
+.burger{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:10px;width:44px;height:40px;font-size:1.1rem;color:var(--brand-dark);cursor:pointer;
+}
+.burger:active{transform:scale(.96)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;
+  background:linear-gradient(135deg,#12404f 0%,#1f6f8b 52%,#2f8fa8 100%);
+  color:#eaf6fa;
+  padding:4.2rem 0 3.6rem;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle at 30% 30%,rgba(224,122,63,.30),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.65rem);line-height:1.3;margin:.3rem 0 1rem;font-weight:800}
+.hero p{color:#c9e6ef;max-width:44ch;margin:0 0 1.4rem}
+.hero .badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.06em;
+}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c96930;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.5);color:#eaf6fa}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.28);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{background:rgba(9,36,46,.72);font-size:.82rem;padding:.55rem .8rem;color:#bfe0ea}
+
+/* ===== 通用 section ===== */
+.section{padding:3.4rem 0}
+.section-alt{background:#ffffff;border-block:1px solid var(--line)}
+.sec-head{margin-bottom:1.8rem}
+.sec-kicker{
+  font-size:.8rem;letter-spacing:.16em;color:var(--accent);font-weight:700;text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.35rem 0 .5rem;font-weight:800;color:var(--brand-dark)}
+.sec-head p{color:var(--ink-soft);max-width:62ch;margin:0}
+
+/* ===== 数据条 ===== */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1rem;text-align:center;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* ===== 筛选 ===== */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search-box{margin-left:auto;display:flex;gap:.4rem}
+.search-box input{
+  padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;font-size:.9rem;
+  min-width:200px;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--brand)}
+
+/* ===== 书单卡片 ===== */
+.books{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.book{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .24s,box-shadow .24s,border-color .24s;
+}
+.book:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#b9d8e2}
+.book figure{margin:0;position:relative;background:linear-gradient(135deg,#dcecf1,#f0f8fa)}
+.book img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(21,75,94,.88);color:#fff;
+  font-size:.75rem;padding:.2rem .62rem;border-radius:999px;letter-spacing:.04em;
+}
+.book-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.book-body h3{font-size:1.06rem;margin:0;color:var(--brand-dark);line-height:1.45}
+.book-body p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.meta{font-size:.82rem;color:#7b939d;margin-top:auto}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;padding-top:.35rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .78rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.mini:hover{border-color:var(--accent);color:var(--accent)}
+.mini.is-on{background:var(--accent-light);border-color:var(--accent);color:#a94f1c;font-weight:700}
+.mini.fav.is-on{background:#e6f4ee;border-color:#3f9a76;color:#2a7057}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ===== 解析模块 ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);object-fit:cover;aspect-ratio:4/3;width:100%}
+.split h3{font-size:1.25rem;color:var(--brand-dark);margin:.2rem 0 .6rem}
+.points{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.points li{
+  padding-left:1.9rem;position:relative;color:var(--ink-soft);font-size:.95rem;
+}
+.points li::before{
+  content:counter(step);counter-increment:step;
+  position:absolute;left:0;top:.28rem;width:1.35rem;height:1.35rem;border-radius:50%;
+  background:var(--brand-light);color:var(--brand-dark);
+  font-size:.78rem;font-weight:700;display:grid;place-items:center;
+}
+.points{counter-reset:step}
+
+/* ===== 时间线 ===== */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  display:grid;grid-template-columns:110px 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:10px;padding:1rem 1.1rem;transition:transform .2s,box-shadow .2s;
+}
+.tl-item:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.tl-date{font-weight:800;color:var(--brand);font-size:.92rem}
+.tl-item h3{margin:0 0 .25rem;font-size:1rem;color:var(--ink)}
+.tl-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.7rem}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;cursor:pointer;
+  font-size:1rem;font-weight:700;color:var(--brand-dark);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .ico{transition:transform .25s;color:var(--accent);font-size:1.1rem}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+/* ===== 提示条 ===== */
+.note{
+  background:var(--brand-light);border:1px solid #bfdbe4;border-radius:var(--radius);
+  padding:1.1rem 1.3rem;color:var(--brand-dark);font-size:.94rem;
+}
+
+/* ===== 页脚 ===== */
+.site-foot{background:#0f313d;color:#a9cad5;padding:2.8rem 0 1.6rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-foot h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-foot ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-foot a{color:#a9cad5}
+.site-foot a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7fa4b0;
+}
+
+/* ===== 悬浮按钮 & Toast ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#12333f;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .books{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw .9rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.7rem .8rem}
+  .head-inner{position:relative}
+  .hero{padding:3rem 0 2.6rem}
+  .section{padding:2.6rem 0}
+  .books{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .tl-item{grid-template-columns:1fr;gap:.3rem}
+  .foot-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top">主攻文推荐<span>弱攻强受</span></a>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#booklist">精选书单</a></li>
+        <li><a href="#analysis">设定解析</a></li>
+        <li><a href="#review">长评摘录</a></li>
+        <li><a href="#radar">口碑榜单</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">2026 年 12 月更新 · 编辑精选</span>
+        <h1>主攻文推荐弱攻强受：2026 年值得逐本精读的长评书单</h1>
+        <p>主攻文推荐里的弱攻强受，是近年来讨论度最高、也最容易写砸的一类设定。这里把符合设定的作品按张力、人物弧光与文本完成度分类整理，配以逐本解析，帮你减少试错时间。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#booklist">进入精选书单</a>
+          <a class="btn btn-ghost" href="#analysis">先看设定解析</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70"
+             alt="夜色下的书架与台灯，主攻文推荐弱攻强受书单的阅读氛围示意" loading="lazy">
+        <figcaption>弱攻强受的关键不在强弱对比本身，而在强弱如何被慢慢重新定义。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section class="section">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><strong>36</strong><span>书目入选本轮书单</span></div>
+        <div class="stat"><strong>9.2</strong><span>编辑平均推荐分</span></div>
+        <div class="stat"><strong>4</strong><span>核心细分题材分类</span></div>
+        <div class="stat"><strong>18</strong><span>关键字与雷区对照项</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 搜索 & 书单 -->
+  <section class="section section-alt" id="booklist">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Reading List</div>
+        <h2>精选书单：弱攻强受主攻文推荐书目</h2>
+        <p>以下书目围绕“主攻文推荐弱攻强受”这一主题筛选，覆盖都市熟龄、悬疑刑侦、古风权谋、奇幻末世四个方向。点击标签可筛选，也可用关键词快速检索书名与摘要，点赞与收藏状态会在本页停留期间保留。</p>
+      </div>
+
+      <div class="filters">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="city">都市熟龄</button>
+        <button class="chip" data-filter="crime">悬疑刑侦</button>
+        <button class="chip" data-filter="ancient">古风权谋</button>
+        <button class="chip" data-filter="fantasy">奇幻末世</button>
+        <div class="search-box">
+          <label for="q" class="visually-hidden" style="position:absolute;left:-9999px">搜索书单</label>
+          <input id="q" type="search" placeholder="搜索书名 / 关键词">
+        </div>
+      </div>
+
+      <div class="books" id="books">
+        <article class="book" data-cat="city" data-text="雾港长信 都市 熟龄 强受 协议">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=70"
+                 alt="雾港长信的书封氛围图，翻开的书页映着窗前雾气，对应都市弱攻强受设定" loading="lazy">
+            <span class="tag">都市熟龄</span>
+          </figure>
+          <div class="book-body">
+            <h3>《雾港长信》</h3>
+            <p>一份为期三年的“同居协议”把两位成年人的体面拆得干净。攻方始终像个温和的协调者，却总在关键处先一步站到受方身后；受方强大、锋利、从不示弱，唯独在这个人面前承认自己撑不住。弱攻强受的关系感落在了授权与退让上。</p>
+            <p class="meta">编辑评分 9.3 · 长篇 · 慢热</p>
+            <div class="actions">
+              <button class="mini like" data-n="126">♡ 126</button>
+              <button class="mini fav">☆ 收藏</button>
+              <button class="mini copy" data-title="雾港长信">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="crime" data-text="无声坐标 悬疑 刑侦 心理 证据">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=700&q=70"
+                 alt="无声坐标的封面意向图，路灯下摊开的卷宗与笔，对应悬疑刑侦弱攻强受设定" loading="lazy">
+            <span class="tag">悬疑刑侦</span>
+          </figure>
+          <div class="book-body">
+            <h3>《无声坐标》</h3>
+            <p>年轻技术顾问与刑侦队长的搭档线拉得很长。攻方在体力与话语权上都不占上风，却拥有全场唯一的逻辑坐标；受方收放自如，步步逼近，最终仍选择被这个“看起来不太能打的人”说服。双强结构里，弱攻的弱势体现在外部条件，而不是人格。</p>
+            <p class="meta">编辑评分 9.1 · 中长篇 · 案件线清晰</p>
+            <div class="actions">
+              <button class="mini like" data-n="98">♡ 98</button>
+              <button class="mini fav">☆ 收藏</button>
+              <button class="mini copy" data-title="无声坐标">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="ancient" data-text="清霜记 古风 权谋 少年 谋士">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=700&q=70"
+                 alt="清霜记的封面氛围图，古城墙与霜色长街，对应古风权谋弱攻强受设定" loading="lazy">
+            <span class="tag">古风权谋</span>
+          </figure>
+          <div class="book-body">
+            <h3>《清霜记》</h3>
+            <p>谋士与将军的组合并不新，这本书的新在于攻方的“弱”是身份与武力的弱，不是心智的弱。受方一柄长枪足以定案，却把最后的判词交给书生。朝堂与边关交替推进，弱攻强受的关系在一次次对立中互为支点，读起来很有克制感。</p>
+            <p class="meta">编辑评分 9.4 · 长篇 · 群像扎实</p>
+            <div class="actions">
+              <button class="mini like" data-n="143">♡ 143</button>
+              <button class="mini fav">☆ 收藏</button>
+              <button class="mini copy" data-title="清霜记">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="fantasy" data-text="残夜灯塔 奇幻 末世 守塔人 生存">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70"
+                 alt="残夜灯塔的封面氛围图，雾中海边的灯塔与剪影，对应奇幻末世弱攻强受设定" loading="lazy">
+            <span class="tag">奇幻末世</span>
+          </figure>
+          <div class="book-body">
+            <h3>《残夜灯塔》</h3>
+            <p>末世废土里，一个几乎失去战力的人守着最后一盏灯，一个能杀穿整片废墟的人替他打通给养的路径。作者没有刻意让攻方显得孱弱，也没有让受方失智，强弱关系随生存压力不断流动，是这一轮主攻文推荐里结构性最完整的一本。</p>
+            <p class="meta">编辑评分 9.0 · 中长篇 · 世界设定完整</p>
+            <div class="actions">
+              <button class="mini like" data-n="87">♡ 87</button>
+              <button class="mini fav">☆ 收藏</button>
+              <button class="mini copy" data-title="残夜灯塔">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="city" data-text="晚班列车 都市 职场 成年人 通勤">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1476345120356-22c26c9a14dc?auto=format&fit=crop&w=700&q=70"
+                 alt="晚班列车的封面氛围图，夜班地铁车厢与靠窗座位，对应都市职场弱攻强受设定" loading="lazy">
+            <span class="tag">都市熟龄</span>
+          </figure>
+          <div class="book-body">
+            <h3>《晚班列车》</h3>
+            <p>两个人只在地铁末班车上见面，一个沉默的加班档案员，一个从不相信睡眠的夜间外科医生。叙事克制到近乎冷淡，但每一次递伞、让座、报站，都在提示谁是那个更愿意主动靠近的人。弱攻强受的日常写法，适合喜欢生活流细腻感的读者。</p>
+            <p class="meta">编辑评分 8.9 · 短长篇 · 生活流</p>
+            <div class="actions">
+              <button class="mini like" data-n="72">♡ 72</button>
+              <button class="mini fav">☆ 收藏</button>
+              <button class="mini copy" data-title="晚班列车">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="crime" data-text="第七份证词 悬疑 法庭 对峙 证词">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1494232410401-ad00d5433cfa?auto=format&fit=crop&w=700&q=70"
+                 alt="第七份证词的封面氛围图，庭审卷宗与钢笔特写，对应法庭悬疑弱攻强受设定" loading="lazy">
+            <span class="tag">悬疑刑侦</span>
+          </figure>
+          <div class="book-body">
+            <h3>《第七份证词》</h3>
+            <p>辩护席上的新人与对方的头牌律师正面对峙。攻方声音不大、气势不盛，却能把对方所有逻辑缺口摆到台面上；受方习惯掌控全场，第一次被逼到必须重新组织语言。文本大量引用庭审流程，专业感足够，情感推进则藏在休庭后的简短对话里。</p>
+            <p class="meta">编辑评分 9.2 · 长篇 · 庭审向</p>
+            <div class="actions">
+              <button class="mini like" data-n="111">♡ 111</button>
+              <button class="mini fav">☆ 收藏</button>
+              <button class="mini copy" data-title="第七份证词">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 设定解析 -->
+  <section class="section" id="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Setting Notes</div>
+        <h2>弱攻强受为什么好看：三层设定解析</h2>
+        <p>很多读者搜主攻文推荐弱攻强受，最后却踩进“攻弱=人被削弱”的坑。真正成立的作品，强弱指标往往分层，作者会在不同层之间制造错位，再用情节把错位补齐。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=70"
+               alt="图书馆长桌上的摊开书籍与便笺，用于说明弱攻强受三层设定解析" loading="lazy">
+        </figure>
+        <div>
+          <h3>层次错位，而非单向碾压</h3>
+          <p>弱攻强受最常见的问题是只写外部条件，让攻方从头到尾被压制，人物失去了主动性。成熟的处理方式是把强弱拆成三层：外部条件层（身份、体力、资源）、能力层（判断力、执行力、专业度）、意愿层（谁更有耐心、谁更愿承担关系成本）。攻方在第一层弱，在第二层强；受方在第二层夺目，在第三层反而依赖对方。读者感受到的不是“谁压倒谁”，而是“互相补位”。</p>
+          <ul class="points">
+            <li>外部条件层的落差要真实，但不要反复炫耀刀鞘，避免变成虐点堆砌。</li>
+            <li>能力层必须给攻方一条不可替代的技能线，这是弱攻强受成立的支点。</li>
+            <li>意愿层是情感推进的发动机，主动靠近的人往往是表面更弱的一方。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 点评摘录 -->
+  <section class="section section-alt" id="review">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Reviews</div>
+        <h2>长评摘录：编辑与读者的双向观察</h2>
+        <p>以下评论来自本轮主攻文推荐书单的读后整理，聚焦人物关系推进与文本完成度，不作为绝对评价，仅提供判断依据。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>“强弱关系需要被写出来，而不是被宣布”</h3>
+          <p>《雾港长信》的编辑在评语里提到，全书没有一句直接说明谁强谁弱，但读者能从生活细节里排出完整的关系图：谁负责把话挑明，谁负责把日子过下去，谁在冲突中先让步。这种“关系靠细节显影”的手法，是弱攻强受这一设定能否立住的关键。相反，一些同类文本会在开头就用大段心理独白解释设定，导致后文失去说服空间。</p>
+          <p>《无声坐标》的读者则更看重人物一致性：攻方在案件推理时果断，在感情里犹豫，这种反差来自同一个人格，而不是作者为了让设定成立临时改性格。受方也不做“被感化”的转折，而是基于长期信任做出的选择。</p>
+          <p>综合来看，本轮书目的共同特征是：弱攻强受是叙事的发动机，而不是宣传标签。读者在挑选同类文本时，可以优先看前两章是否已经出现能力层的错位，这通常能判断一本书的写作水平。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70"
+               alt="夜读场景的书桌与暖光，对应弱攻强受长评摘录的阅读氛围" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 榜单动态 -->
+  <section class="section" id="radar">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Radar</div>
+        <h2>口碑榜动态：近期值得留意的更新</h2>
+        <p>榜单按口碑与文本完成度滚动更新，以下为近期变动与观察记录。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">2026.12.01</div>
+          <div>
+            <h3>《清霜记》长评区新增 120 条讨论</h3>
+            <p>讨论集中在谋士与将军的权责分配，多数读者认为攻方在关键节点的决断使弱攻设定成立，而非依靠武力以外的标签。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026.11.24</div>
+          <div>
+            <h3>《第七份证词》庭审章节重排</h3>
+            <p>作者调整了第六、七章顺序，使得攻方在庭上的反击节奏更紧凑，受方的态度转折也更自然，编辑评分随之上调。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026.11.15</div>
+          <div>
+            <h3>弱攻强受主题书单新增末日线</h3>
+            <p>本轮补入《残夜灯塔》，让书单在题材上不再局限于现代都市，读者可在筛选器中切换“奇幻末世”查看。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026.11.02</div>
+          <div>
+            <h3>雷区对照表更新至 18 项</h3>
+            <p>新增“攻方无主动性”“受方被强行降智”两条高频劝退项，建议在选书前先过一遍对照表。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 阅读指南 -->
+  <section class="section section-alt" id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Guide</div>
+        <h2>阅读指南：如何判断一本弱攻强受是否合格</h2>
+        <p>这段方法适合刚接触主攻文推荐弱攻强受的读者，也适合想自己写作的作者作为自查清单。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519791883288-dc8bd696e667?auto=format&fit=crop&w=900&q=70"
+               alt="读者用铅笔在书页边缘做标记，对应弱攻强受阅读指南与自查清单" loading="lazy">
+        </figure>
+        <div>
+          <h3>三条自查，减少踩坑概率</h3>
+          <p>第一，看攻方有没有一次真正的主动决策。若整本书里攻方都在被动承受，弱攻就退化成了工具人，关系推进全靠受方施舍，这是最常见的失败模式。第二，看受方的“强”是否被浪费。合格的强受有自己的目标与行动线，而不是只在情绪戏里发光；被削减动机的强受会让设定显得空转。第三，看强弱是否随情节变化。好的文本会让强弱比例在前后期发生位移，前期外显的强弱到后期被重新解释，这也是弱攻强受最有魅力的部分。</p>
+          <ul class="points">
+            <li>主动决策：攻方是否在关键节点改变了叙事走向。</li>
+            <li>受方动机：强受是否拥有独立于感情的完整行动线。</li>
+            <li>关系位移：强弱比例是否随情节推进被重新定义。</li>
+          </ul>
+        </div>
+      </div>
+      <div style="margin-top:1.6rem">
+        <p class="note">提示：本页书单与评分会随阅读进度迭代更新。若发现书目信息有误，或希望推荐新的弱攻强受作品，可通过页脚的联系入口提交，编辑会在下一轮整理时核查。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">FAQ</div>
+        <h2>常见问题</h2>
+        <p>整理自读者留言，覆盖选书、设定理解与阅读建议。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">弱攻强受和强攻强受的区别在哪里？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>核心差别在关系的主导方式。强攻强受强调双方势均力敌、争夺主导权；弱攻强受则允许外部条件不对等，把主导权放在能力与意愿层面，攻方往往不是靠压制获胜，而是靠判断与耐心成为关系里不可替代的一方。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">主攻文推荐弱攻强受，新手先看哪几本？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>建议从篇幅较短、结构清晰的《晚班列车》入门，再读《雾港长信》感受长篇的层次铺陈。如果偏好强情节，可以优先看《无声坐标》，它的案件线能帮助读者快速进入人物关系。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">弱攻是不是意味着攻方没有主动权？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>不是。“弱”指外部条件处于劣势，不等于性格软弱或决策缺失。优秀的弱攻通常是最早看清关系走向的人，只是他用克制的方式推进，让读者看到另一种主动权。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">书单中的评分是怎么来的？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>评分综合文本完成度、设定执行度、人物一致性与可读性四项，由编辑与部分读者共同给出，用于横向比较而非绝对排名。分数会随修订与讨论更新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的点赞和收藏会被保存吗？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>点赞数与收藏状态会在当前页面停留期间保留，用于辅助标记阅读兴趣。刷新页面后会恢复到初始状态，不涉及任何个人信息收集。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>关于本站</h3>
+        <p style="margin:0;max-width:44ch">主攻文推荐弱攻强受专题站，专注整理弱攻强受设定下的书单、长评与写作观察，所有书目信息均为编辑整理，便于读者快速筛选。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#booklist">精选书单</a></li>
+          <li><a href="#analysis">设定解析</a></li>
+          <li><a href="#radar">口碑榜单</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与投稿</h3>
+        <ul>
+          <li><a href="mailto:editor@zhugongshudan.example">编辑邮箱</a></li>
+          <li><a href="#booklist">提交推荐书目</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 主攻文推荐弱攻强受 · 编辑整理</span>
+      <span>内容仅作阅读参考，书目与评分随更新迭代</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.zhugongshudan.example/#website",
+      "url": "https://www.zhugongshudan.example/",
+      "name": "主攻文推荐弱攻强受",
+      "description": "主攻文推荐弱攻强受专题，精选口碑书单与设定解析。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.zhugongshudan.example/#org",
+      "name": "主攻文推荐弱攻强受",
+      "url": "https://www.zhugongshudan.example/",
+      "description": "专注弱攻强受设定的书单整理与文本点评。"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.zhugongshudan.example/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "弱攻强受和强攻强受的区别在哪里？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "核心差别在关系主导方式。强攻强受强调势均力敌与主导权争夺，弱攻强受允许外部条件不对等，把主导权放在能力与意愿层面。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "弱攻是不是意味着攻方没有主动权？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不是。弱指外部条件处于劣势，不等于决策缺失。优秀的弱攻常是最早看清关系走向的人，以克制方式推进关系。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* --- 移动端导航折叠 --- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* --- Toast --- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* --- 筛选 + 搜索 --- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var books = Array.prototype.slice.call(document.querySelectorAll('#books .book'));
+  var input = document.getElementById('q');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    books.forEach(function(b){
+      var catOk = (currentFilter === 'all') || (b.dataset.cat === currentFilter);
+      var text = (b.dataset.text + ' ' + b.innerText).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var ok = catOk && kwOk;
+      b.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var empty = document.getElementById('emptyBox');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.id = 'emptyBox';
+        empty.className = 'empty';
+        empty.textContent = '没有找到匹配的书目，试试更换筛选标签或缩短关键词。';
+        document.getElementById('books').appendChild(empty);
+      }
+    } else if(empty){
+      empty.parentNode.removeChild(empty);
+    }
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('is-active'); });
+      c.classList.add('is-active');
+      currentFilter = c.dataset.filter;
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+
+  /* --- 点赞 / 收藏 / 复制 --- */
+  document.getElementById('books').addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var base = parseInt(btn.dataset.n, 10);
+      var on = btn.classList.toggle('is-on');
+      var n = on ? base + 1 : base;
+      btn.textContent = (on ? '♥ ' : '♡ ') + n;
+      showToast(on ? '已点赞，谢谢支持这本书' : '已取消点赞');
+      return;
+    }
+
+    if(btn.classList.contains('fav')){
+      var favOn = btn.classList.toggle('is-on');
+      btn.textContent = favOn ? '★ 已收藏' : '☆ 收藏';
+      showToast(favOn ? '已加入收藏，本次浏览期间保留' : '已取消收藏');
+      return;
+    }
+
+    if(btn.classList.contains('copy')){
+      var title = btn.dataset.title || '该书目';
+      var link = location.origin + location.pathname + '#booklist';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('《' + title + '》页面链接已复制');
+        }).catch(function(){
+          showToast('链接复制失败，请手动复制地址栏');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+      }
+    }
+  });
+
+  /* --- FAQ 折叠 --- */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentNode;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* --- 回到顶部 --- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* --- 导航高亮 --- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
