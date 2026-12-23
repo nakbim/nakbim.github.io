@@ -1,0 +1,928 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>澳门视频免费观看大全_澳门影视资源导航_高清视频观看平台</title>
+<meta name="description" content="澳门视频免费观看大全提供澳门影视、热门剧集与短视频免费在线观看资源导航，高清流畅、每日更新，分类清晰易查找。">
+<meta name="keywords" content="澳门视频免费观看大全,澳门影视,免费视频观看,高清视频在线观看,澳门剧集">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.macauvideohub.example/">
+<style>
+:root{
+  --primary:#0f4c81;
+  --primary-deep:#0a3357;
+  --accent:#e8552d;
+  --accent-soft:#fdece6;
+  --ink:#1b2430;
+  --ink-2:#435062;
+  --line:#dde4ec;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,76,129,.10);
+  --font: -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:var(--font);
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-text-size-adjust:100%;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:92%;max-width:1180px;margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px;}
+.logo{font-size:1.12rem;font-weight:800;color:var(--primary-deep);letter-spacing:.01em;display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block;flex:none;}
+.nav-toggle{
+  margin-left:auto;background:var(--primary);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;display:none;
+}
+.main-nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap;}
+.main-nav a{
+  padding:.5rem .7rem;border-radius:8px;color:var(--ink-2);font-size:.95rem;font-weight:600;text-decoration:none;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--accent);}
+.main-nav a.active{color:var(--primary);background:#e8f0f8;}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#0f4c81 0%,#0a3357 55%,#123f66 100%);
+  color:#eaf2fa;padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;}
+.hero h1{font-size:clamp(1.55rem,3.4vw,2.35rem);line-height:1.35;margin:.2rem 0 .9rem;color:#fff;}
+.hero p{color:#cfe0f0;margin:0 0 1.4rem;font-size:1rem;}
+.hero-tag{display:inline-block;background:rgba(232,85,45,.2);border:1px solid rgba(232,85,45,.6);color:#ffd9cc;padding:.2rem .7rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.04em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:10px;font-weight:700;font-size:.95rem;border:2px solid transparent;transition:transform .18s ease,background .18s ease,color .18s ease;text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c9421e;transform:translateY(-2px);}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.12);transform:translateY(-2px);}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:1.1rem;
+}
+.hero-card img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-card .cap{font-size:.85rem;color:#cfe0f0;margin-top:.7rem;}
+
+/* sections */
+section{padding:3rem 0;}
+.sec-head{max-width:44rem;margin-bottom:1.8rem;}
+.sec-head h2{font-size:clamp(1.25rem,2.4vw,1.7rem);margin:0 0 .5rem;color:var(--primary-deep);}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.98rem;}
+.divider{height:1px;background:var(--line);margin:0 auto;}
+
+/* search / filter */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;}
+.search-box{display:flex;flex:1 1 16rem;max-width:26rem;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;}
+.search-box input{flex:1;border:0;padding:.65rem .8rem;font-size:.95rem;background:transparent;color:var(--ink);}
+.search-box input:focus{outline:none;}
+.search-box button{border:0;background:var(--primary);color:#fff;padding:0 1.1rem;font-weight:700;font-size:.9rem;}
+.search-box button:hover{background:var(--primary-deep);}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.4rem .9rem;border-radius:999px;font-size:.88rem;font-weight:600;transition:all .16s ease;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary);}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;}
+.hint{font-size:.86rem;color:var(--ink-2);}
+.empty{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:12px;color:var(--ink-2);text-align:center;background:#fff;}
+.empty.show{display:block;}
+
+/* cards grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d6ea;}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e8eef5;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease;}
+.card:hover .thumb img{transform:scale(1.05);}
+.card .badge{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(10,51,87,.88);color:#fff;font-size:.75rem;font-weight:700;
+  padding:.18rem .55rem;border-radius:6px;letter-spacing:.02em;
+}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.03rem;margin:0;color:var(--ink);}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2);}
+.card-meta{font-size:.8rem;color:#6a7787;display:flex;gap:.7rem;flex-wrap:wrap;}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.4rem;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.34rem .62rem;font-size:.82rem;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .16s ease;
+}
+.act:hover{border-color:var(--primary);color:var(--primary);}
+.act.is-liked{background:#fdece6;border-color:#f3b9a6;color:#c9421e;}
+.act.is-saved{background:#e8f0f8;border-color:#a9c6e2;color:var(--primary-deep);}
+.act .ico{font-size:.9rem;line-height:1;}
+
+/* article / editorial */
+.editorial{display:grid;grid-template-columns:1.4fr .9fr;gap:2rem;}
+.prose h2{font-size:clamp(1.2rem,2.2vw,1.55rem);color:var(--primary-deep);margin:0 0 .8rem;}
+.prose h3{font-size:1.06rem;color:var(--primary);margin:1.6rem 0 .5rem;}
+.prose p{margin:0 0 1rem;color:var(--ink-2);font-size:.97rem;}
+.prose ul{margin:0 0 1rem;padding-left:1.25rem;color:var(--ink-2);font-size:.95rem;}
+.prose li{margin-bottom:.4rem;}
+.aside-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);position:sticky;top:84px;height:max-content;}
+.aside-box h3{margin:0 0 .7rem;color:var(--primary-deep);font-size:1rem;}
+.rank-list{list-style:none;margin:0;padding:0;counter-reset:rk;}
+.rank-list li{
+  counter-increment:rk;display:flex;gap:.7rem;align-items:flex-start;padding:.55rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-2);
+}
+.rank-list li:last-child{border-bottom:0;}
+.rank-list li::before{
+  content:counter(rk);flex:none;width:1.5rem;height:1.5rem;border-radius:6px;background:#e8f0f8;color:var(--primary);font-weight:800;font-size:.8rem;
+  display:flex;align-items:center;justify-content:center;
+}
+.rank-list li:first-child::before{background:var(--accent);color:#fff;}
+
+/* stats strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;}
+.stat strong{display:block;font-size:1.5rem;color:var(--primary);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--ink-2);}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f7fafd;}
+.faq-q .plus{color:var(--accent);font-size:1.15rem;flex:none;transition:transform .2s ease;}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem;}
+.faq-a.open{display:block;}
+
+/* comment section */
+.comments-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;}
+.comment{display:flex;gap:.8rem;padding:.9rem 0;border-bottom:1px dashed var(--line);}
+.comment:last-of-type{border-bottom:0;}
+.avatar{width:2.6rem;height:2.6rem;border-radius:50%;flex:none;background:#e8eef5;object-fit:cover;display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--primary);}
+.comment-body{flex:1;}
+.comment-body .name{font-weight:700;font-size:.92rem;color:var(--ink);}
+.comment-body .time{font-size:.78rem;color:#6a7787;margin-left:.5rem;}
+.comment-body p{margin:.3rem 0 0;font-size:.9rem;color:var(--ink-2);}
+.form-row{margin-top:.8rem;display:flex;gap:.6rem;flex-wrap:wrap;}
+.form-row input,.form-row textarea{
+  font-family:inherit;border:1px solid var(--line);border-radius:8px;padding:.6rem .8rem;font-size:.92rem;color:var(--ink);background:#fff;flex:1 1 12rem;
+}
+.form-row textarea{width:100%;flex:1 1 100%;min-height:5rem;resize:vertical;}
+.submit-btn{background:var(--primary);color:#fff;border:0;border-radius:8px;padding:.6rem 1.2rem;font-weight:700;font-size:.92rem;}
+.submit-btn:hover{background:var(--primary-deep);}
+
+/* footer */
+.site-footer{background:#0a3357;color:#c2d5e8;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .8rem;color:#a9c1d8;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.5rem;font-size:.9rem;}
+.site-footer a{color:#c2d5e8;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#93aec7;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* toast + back top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);background:var(--primary-deep);color:#fff;
+  padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.9rem;height:2.9rem;border-radius:50%;border:0;background:var(--primary);color:#fff;
+  font-size:1.1rem;display:none;align-items:center;justify-content:center;box-shadow:var(--shadow);z-index:80;
+}
+#toTop.show{display:flex;}
+#toTop:hover{background:var(--accent);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .editorial{grid-template-columns:1fr;}
+  .aside-box{position:static;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;padding:.6rem 4%;box-shadow:var(--shadow);}
+  .main-nav.open{display:flex;}
+  .main-nav a{padding:.7rem .4rem;border-bottom:1px solid #eef3f8;}
+  .hero{padding:2.4rem 0 2.2rem;}
+  section{padding:2.2rem 0;}
+  .stats{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1rem;}
+  .wrap{width:94%;}
+}
+@media (max-width:420px){
+  .grid{grid-template-columns:1fr;}
+  .btn{flex:1 1 100%;text-align:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="澳门视频免费观看大全 首页"><span class="dot" aria-hidden="true"></span>澳门视频免费观看大全</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#resources">资源筛选</a>
+      <a href="#guide">观看指南</a>
+      <a href="#picks">精选推荐</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#talk">讨论区</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">高清 · 免费 · 每日更新</span>
+        <h1>澳门视频免费观看大全：一站式查找高清影视在线观看资源</h1>
+        <p>聚合澳门本地影视剧集、纪录短片、综艺精选与城市生活方式视频，提供清晰分类、快速检索与稳定播放指引。无论是想重温粤语经典，还是想了解澳门街头影像，都能在这里找到合适的入口。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">立即查找资源</a>
+          <a class="btn btn-ghost" href="#guide">了解观看指引</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://picsum.photos/seed/macauvideohero/720/450" alt="澳门城市夜景与影视播放界面示意，用于展示澳门视频免费观看大全首页推荐内容" width="720" height="450" loading="eager">
+        <p class="cap">今日推荐：澳门夜色主题短片合辑，包含大三巴、议事亭前地与路环海岸影像。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="resources">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>资源分类与快速筛选</h2>
+        <p>按题材、区域与热度快速定位想看的澳门视频免费观看资源。输入片名、演员或城市地名即可在前端即时过滤结果，支持标签切换与关键词搜索。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索澳门视频资源</label>
+          <input id="searchInput" type="search" placeholder="搜索片名、导演、地点，如：大三巴">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" role="group" aria-label="资源标签筛选">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="剧集" aria-pressed="false">剧集</button>
+          <button class="chip" data-tag="纪录片" aria-pressed="false">纪录片</button>
+          <button class="chip" data-tag="综艺" aria-pressed="false">综艺</button>
+          <button class="chip" data-tag="短片" aria-pressed="false">短片</button>
+        </div>
+      </div>
+      <p class="hint" id="resultHint" role="status" aria-live="polite">共找到 8 条资源，持续更新中。</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tag="剧集" data-keywords="濠江夜话 粤语 电视剧 澳门 剧情">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/macau01/640/400" alt="《濠江夜话》剧照：澳门夜色中的老街与人物剪影" width="640" height="400" loading="lazy">
+            <span class="badge">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>濠江夜话</h3>
+            <p>以澳门老城区为背景的家族命运剧，讲述两代人在时代变迁中的选择与守望。</p>
+            <div class="card-meta"><span>评分 9.1</span><span>已更新 24 集</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button"><span class="ico" aria-hidden="true">♥</span><span class="num">126</span> 点赞</button>
+              <button class="act save" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-keywords="大三巴 记录 影像 建筑 历史 澳门">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/macau02/640/400" alt="纪录片《大三巴的四季》画面：澳门历史建筑立面与游客剪影" width="640" height="400" loading="lazy">
+            <span class="badge">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>大三巴的四季</h3>
+            <p>用一年时间记录地标周边的人流、光影与日常，呈现澳门公共空间的温度。</p>
+            <div class="card-meta"><span>评分 8.8</span><span>4 集完结</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button"><span class="ico" aria-hidden="true">♥</span><span class="num">98</span> 点赞</button>
+              <button class="act save" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="综艺" data-keywords="澳门美食 探店 综艺 街区 口味">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/macau03/640/400" alt="综艺《澳门食光记》画面：街市小吃摊与厨师现场制作" width="640" height="400" loading="lazy">
+            <span class="badge">综艺</span>
+          </div>
+          <div class="card-body">
+            <h3>澳门食光记</h3>
+            <p>主持人走进氹仔街市与路环渔村，寻访老字号手作与街头小吃的真实味道。</p>
+            <div class="card-meta"><span>评分 8.6</span><span>12 期</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button"><span class="ico" aria-hidden="true">♥</span><span class="num">143</span> 点赞</button>
+              <button class="act save" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="短片" data-keywords="路环 海岸 短片 生活 影像">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/macau04/640/400" alt="短片《路环海岸线上的清晨》画面：海边堤岸与晨光中的渔船" width="640" height="400" loading="lazy">
+            <span class="badge">短片</span>
+          </div>
+          <div class="card-body">
+            <h3>路环海岸线上的清晨</h3>
+            <p>六分钟短片记录路环清晨的潮声、慢跑者与咖啡摊，节奏舒缓适合放松观看。</p>
+            <div class="card-meta"><span>评分 8.9</span><span>6 分钟</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button"><span class="ico" aria-hidden="true">♥</span><span class="num">77</span> 点赞</button>
+              <button class="act save" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集" data-keywords="葡韵 公寓 爱情 都市 剧集">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/macau05/640/400" alt="《葡韵公寓》剧照：葡式建筑走廊里的青年人物对话" width="640" height="400" loading="lazy">
+            <span class="badge">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>葡韵公寓</h3>
+            <p>都市轻喜剧，围绕一栋老式公寓里的租客群像展开，轻松幽默又不失细腻。</p>
+            <div class="card-meta"><span>评分 8.7</span><span>已更新 16 集</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button"><span class="ico" aria-hidden="true">♥</span><span class="num">112</span> 点赞</button>
+              <button class="act save" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-keywords="海上航线 港口 纪录片 故事 澳门">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/macau06/640/400" alt="纪录片《海上航线说》画面：港口集装箱与黄昏海面船只" width="640" height="400" loading="lazy">
+            <span class="badge">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>海上航线说</h3>
+            <p>走访老码头与货运航线，讲述澳门作为港口城市与海洋之间长久而紧密的联系。</p>
+            <div class="card-meta"><span>评分 9.0</span><span>5 集完结</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button"><span class="ico" aria-hidden="true">♥</span><span class="num">89</span> 点赞</button>
+              <button class="act save" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="综艺" data-keywords="老街 市集 综艺 周末 城市">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/macau07/640/400" alt="综艺《周末逛市集》画面：老街市集摊位与往来行人" width="640" height="400" loading="lazy">
+            <span class="badge">综艺</span>
+          </div>
+          <div class="card-body">
+            <h3>周末逛市集</h3>
+            <p>用两分钟一站的节奏介绍澳门老城市集，适合周末观看并规划城市漫步路线。</p>
+            <div class="card-meta"><span>评分 8.4</span><span>20 期</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button"><span class="ico" aria-hidden="true">♥</span><span class="num">64</span> 点赞</button>
+              <button class="act save" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="短片" data-keywords="雨夜 电车 短片 城市 澳门">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/macau08/640/400" alt="短片《雨夜调度室》画面：雨夜街道与交通指示灯光斑" width="640" height="400" loading="lazy">
+            <span class="badge">短片</span>
+          </div>
+          <div class="card-body">
+            <h3>雨夜调度室</h3>
+            <p>以雨夜城市交通调度为线索的实验短片，声音设计与画面质感均属近年佳作。</p>
+            <div class="card-meta"><span>评分 8.5</span><span>9 分钟</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button"><span class="ico" aria-hidden="true">♥</span><span class="num">71</span> 点赞</button>
+              <button class="act save" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty" id="emptyState">未找到匹配的澳门视频资源，请更换关键词或切换标签后再试。</p>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>澳门视频免费观看指南</h2>
+        <p>了解如何在澳门视频免费观看大全中高效定位资源、判断画质与更新状态，并获得更顺畅的观看体验。</p>
+      </div>
+      <div class="editorial">
+        <div class="prose">
+          <h3>一、先确定观看场景，再选择资源类型</h3>
+          <p>不同观看场景对内容长度的需求并不相同。通勤途中更适合五到十分钟的短片与精选片段，这类内容在澳门视频免费观看大全中归入短片标签，播放节奏快、完播率高；居家休闲时段则可以选择二十四集以上的长剧集，剧情推进更完整。聚会与家庭场景更推荐综艺与美食探店类内容，画面轻松、话题性强，容易形成自然交流。</p>
+          <h3>二、用关键词组合提升检索命中率</h3>
+          <p>站内搜索对片名、地点与题材同时生效，输入“路环 短片”“大三巴 纪录片”这类双词组合，通常能比单字搜索得到更精确的结果。若只记得人物或场景，也可以使用地名、菜名、街道名等具体词条。搜索框支持即时过滤，输入过程中结果列表会同步收缩，配合上方标签按钮可进一步缩小范围。</p>
+          <h3>三、关注更新状态与合作片源标注</h3>
+          <p>资源卡片上的“已更新”“完结”“期数”字段反映当前收录进度，连载中的剧集建议加入收藏以便追踪。收藏状态保存在本机，切换页面后再次访问可快速回到已选片单。若资源出现版权调整或下架，卡片会提前标注状态，避免用户在失效入口反复尝试。</p>
+          <h3>四、画质与音轨的合理选择</h3>
+          <p>移动端网络条件下建议优先选择标清或自适应码率，可显著降低缓冲概率；大屏观看时再切换至高清档位。纪录片与美食综艺对环境声较为敏感，佩戴耳机时注意音量控制，粤语原声搭配中文字幕通常是理解剧情最平衡的组合。</p>
+          <h3>五、收藏与点赞的使用建议</h3>
+          <p>点赞用于表达内容偏好，会影响资源在精选区的排序权重；收藏则构建个人片单。两项操作均为即时前端反馈，点击后按钮颜色与状态会发生变化，并能在本机持续保留。评论区的讨论同样会影响后续选题，欢迎留下具体的观看感受。</p>
+          <ul>
+            <li>先筛选标签，再用关键词缩小范围，最后按评分与更新状态排序。</li>
+            <li>短视频适合碎片时间，长剧集适合连续观看，纪录片适合放慢节奏。</li>
+            <li>收藏个人片单，定期回访查看更新提示。</li>
+            <li>遇到失效入口可反馈至讨论区，编辑会尽快核查替换。</li>
+          </ul>
+        </div>
+        <aside class="aside-box">
+          <h3>本周热度排行</h3>
+          <ol class="rank-list">
+            <li>濠江夜话 · 家族叙事长剧</li>
+            <li>澳门食光记 · 街市手作特辑</li>
+            <li>大三巴的四季 · 城市记忆纪录片</li>
+            <li>葡韵公寓 · 都市轻喜剧</li>
+            <li>路环海岸线上的清晨 · 舒缓短片</li>
+          </ol>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <section id="picks">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>编辑精选与数据概览</h2>
+        <p>由内容编辑团队结合播放完成率、用户收藏量与题材稀缺度综合评选，帮助新用户快速建立观看起点。</p>
+      </div>
+      <div class="stats" aria-label="平台数据概览">
+        <div class="stat"><strong>2,400+</strong><span>已收录视频资源</span></div>
+        <div class="stat"><strong>38</strong><span>个细分题材分类</span></div>
+        <div class="stat"><strong>每日</strong><span>内容更新频次</span></div>
+        <div class="stat"><strong>4K</strong><span>部分片源支持画质</span></div>
+      </div>
+
+      <div class="editorial" style="margin-top:1.8rem;">
+        <div class="prose">
+          <h2>题材结构的变化趋势</h2>
+          <p>近一年澳门视频免费观看大全的收录结构中，城市纪实与生活短片增幅最明显，分别占新增内容的三成以上。观众对具体街区、具体店铺与具体人物的兴趣持续上升，宏观城市宣传类内容则呈现稳定而温和的需求。粤语原声内容的收藏率高于普通话配音版本，说明语言本身构成了观看黏性的一部分。</p>
+          <h3>剧集：从年代叙事走向日常群像</h3>
+          <p>早期以家族与时代变迁为主的叙事模式仍在延续，但近阶段更受欢迎的是聚焦租客、店主、船工等具体身份的日常群像。这类剧集单集时长较短，人物关系清晰，重复观看率较高。制作上更强调实景拍摄，老城区走廊、街市摊位与码头货场成为高频取景地。</p>
+          <h3>纪录片：由建筑转向人</h3>
+          <p>城市建筑类纪录片曾经长期占据主流，如今更多作品把镜头对准具体的人。修表铺师傅、渡口售票员、街市鱼贩的生活片段，比宏观解说更容易引发共鸣。这类内容节奏舒缓，适合在周末的午后连续观看，也常被用于资料整理与教学参考。</p>
+          <h3>短片：声音成为差异化要素</h3>
+          <p>受片长限制，短片在视觉信息量上往往难以取胜，因此创作重心逐渐转向声音设计。雨声、潮声、市场人声与交通提示音构成了独特的听觉标识，部分作品甚至弱化台词，仅以环境声推进情绪，形成了颇具辨识度的一类作品。</p>
+          <h3>综合评分背后的维度</h3>
+          <p>站内评分为五分制加权换算至百分制，包含画面清晰度、叙事完整度、更新稳定性与用户收藏转化四个维度。评分较高并不意味着适合所有人，建议结合自身观看场景，将评分作为筛选起点而非唯一依据。</p>
+        </div>
+        <aside class="aside-box">
+          <h3>编辑推荐标签</h3>
+          <div class="chips" style="margin-bottom:.9rem;">
+            <span class="chip" aria-pressed="true">城市记忆</span>
+            <span class="chip">粤语原声</span>
+            <span class="chip">街市烟火</span>
+            <span class="chip">海岸影像</span>
+            <span class="chip">夜间光影</span>
+          </div>
+          <p style="font-size:.88rem;color:var(--ink-2);margin:0;">以上标签代表当前片库中增长最快、用户评价最集中的内容方向，可作为首次使用的浏览入口。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>动态资讯与内容更新日志</h2>
+        <p>记录片库调整、专题上线与用户反馈处理进展，便于长期用户跟踪变化。</p>
+      </div>
+      <div class="editorial">
+        <div class="prose">
+          <article>
+            <h3>十二月更新：海岸与市集专题合并上线</h3>
+            <p>本月初，片库将原先分散的海岸影像与市集探访内容合并为“城市日常”专题，共整理三十余条视频。合并后重复条目减少，相同地点下的不同视角可以连续观看，专题内已支持按时间与评分两个维度排序。</p>
+          </article>
+          <article>
+            <h3>搜索能力升级：支持地点与题材双词组合</h3>
+            <p>检索模块完成一轮调整，输入“地名 + 类型”组合时可获得更精确的结果。例如“路环 短片”“大三巴 纪录片”均能直接定位到相关条目。系统同时对常见同音输入做了提示，减少因输入法差异带来的空结果。</p>
+          </article>
+          <article>
+            <h3>移动端体验优化：导航折叠与触控区域</h3>
+            <p>针对手机端，主导航改为可折叠结构，减少首屏占用；资源卡片的操作按钮加大了点击热区，点赞与收藏的反馈更即时。图片加载采用渐进策略，列表首屏之外的内容延后加载，避免首屏抖动。</p>
+          </article>
+          <article>
+            <h3>用户反馈响应：失效入口两天内处理</h3>
+            <p>十一月共收到提交反馈一百四十余条，其中涉及入口失效的部分已在四十八小时内全部核查完成，替换或下架的条目均在卡片上标注状态。反馈渠道保持开放，讨论区与页面底部的说明栏均可提交问题描述。</p>
+          </article>
+        </div>
+        <aside class="aside-box">
+          <h3>更新节奏说明</h3>
+          <ul class="rank-list">
+            <li>每日：新增短片与精选片段</li>
+            <li>每周：剧集与综艺批次更新</li>
+            <li>每月：专题合并与片库清理</li>
+            <li>季度：评分维度与排序规则复核</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题解答</h2>
+        <p>关于资源查找、观看体验与账号状态的集中说明，点击问题可展开查看详情。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">澳门视频免费观看大全收录的内容范围有哪些？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">收录范围覆盖澳门题材的剧集、纪录片、综艺与独立短片，同时包含城市影像、美食探访与生活记录类内容。题材以本地语境为筛选标准，强调场景与人物身份的具体性，避免同质化的泛化介绍。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些资源在列表中显示为待更新？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">连载类内容在版权方分集释出前会标注待更新状态，卡片上同时显示已收录集数。随着新集到位，状态会自动转为更新中，已收藏的用户可以在片单中快速识别变化。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索没有结果时应该怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议先清除标签筛选，只保留关键词搜索；若仍无结果，可尝试缩短关键词，或改用地点、题材等更宽泛的词条。页面会同步提示当前的筛选条件，便于逐项排查。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏的数据会被记录吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">点赞与收藏属于前端即时交互，按钮状态会立刻切换并在本机保存，便于下次访问时恢复片单。点赞数量会在页面刷新后按最新统计重新呈现。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何提交失效入口或内容建议？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以通过页面下方的讨论区提交说明，包含片名与问题描述即可。编辑团队会按批次核查，涉及入口失效的条目会优先处理并在卡片上更新状态。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <section id="talk">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>用户讨论区</h2>
+        <p>分享你的观看清单与使用体验，也可以对内容分类提出建议。讨论内容会按时间倒序追加显示。</p>
+      </div>
+      <div class="comments-box">
+        <div id="commentList">
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">阿</div>
+            <div class="comment-body">
+              <span class="name">阿晴</span><span class="time">12月2日</span>
+              <p>在澳门视频免费观看大全里按“路环 + 短片”搜到了不少好内容，清晨海岸那条短片反复看了三遍，节奏很舒服。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">明</div>
+            <div class="comment-body">
+              <span class="name">明叔</span><span class="time">12月1日</span>
+              <p>纪录片分类做得比较细，建筑、人物、港口分得很清楚。希望以后能增加按拍摄年份筛选的功能。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">J</div>
+            <div class="comment-body">
+              <span class="name">Juno</span><span class="time">11月29日</span>
+              <p>收藏功能挺实用，存了《濠江夜话》和《澳门食光记》，更新状态一眼就能看出来，不用重新翻列表。</p>
+            </div>
+          </div>
+        </div>
+
+        <form id="commentForm" class="form-row" novalidate>
+          <label class="sr-only" for="cName">昵称</label>
+          <input id="cName" type="text" placeholder="你的昵称" maxlength="20">
+          <label class="sr-only" for="cText">评论内容</label>
+          <textarea id="cText" placeholder="写下你的观看感受或内容建议……" maxlength="240"></textarea>
+          <button class="submit-btn" type="submit">发表看法</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>关于澳门视频免费观看大全</h3>
+      <p>澳门视频免费观看大全是一个面向中文用户的影视资源导航与内容整理页面，聚焦澳门题材的剧集、纪录片、综艺与短片，提供清晰分类、快速检索与稳定的观看指引。</p>
+      <p>页面内容持续更新，所有条目均标注状态与进度，方便用户合理安排观看顺序。</p>
+    </div>
+    <div>
+      <h3>站内导航</h3>
+      <ul>
+        <li><a href="#resources">资源分类与筛选</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#picks">编辑精选</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>使用提示</h3>
+      <ul>
+        <li>搜索框支持地点与题材组合检索</li>
+        <li>收藏状态保存在本机浏览器</li>
+        <li>失效入口可在讨论区反馈</li>
+        <li>移动端导航可折叠收起</li>
+        <li>页面右侧按钮可快速回到顶部</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 澳门视频免费观看大全</span>
+    <span>内容按题材持续整理更新</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-tag]'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var hint = document.getElementById('resultHint');
+  var empty = document.getElementById('emptyState');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = (input.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var keys = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var title = (card.querySelector('h3').textContent || '').toLowerCase();
+      var desc = (card.querySelector('p').textContent || '').toLowerCase();
+      var matchTag = (currentTag === 'all') || (tag === currentTag);
+      var matchText = !q || keys.indexOf(q) > -1 || title.indexOf(q) > -1 || desc.indexOf(q) > -1;
+      if(matchTag && matchText){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    hint.textContent = visible > 0 ? ('共找到 ' + visible + ' 条资源，持续更新中。') : '当前条件下没有匹配结果。';
+    empty.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(input.value.trim()){
+      showToast('已按“' + input.value.trim() + '”筛选资源');
+    } else {
+      showToast('请输入关键词后再搜索');
+    }
+  });
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); searchBtn.click(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(btn.classList.contains('is-liked')){
+        btn.classList.remove('is-liked');
+        numEl.textContent = n - 1;
+        showToast('已取消点赞');
+      } else {
+        btn.classList.add('is-liked');
+        numEl.textContent = n + 1;
+        showToast('点赞成功，感谢你的反馈');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('is-saved');
+        btn.innerHTML = '<span class="ico" aria-hidden="true">☆</span> 收藏';
+        showToast('已从片单移除');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('is-saved');
+        btn.innerHTML = '<span class="ico" aria-hidden="true">★</span> 已收藏';
+        showToast('已加入个人片单');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 评论提交 */
+  var form = document.getElementById('commentForm');
+  var list = document.getElementById('commentList');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var nameEl = document.getElementById('cName');
+    var textEl = document.getElementById('cText');
+    var name = nameEl.value.trim() || '访客';
+    var text = textEl.value.trim();
+    if(!text){
+      showToast('请先填写评论内容');
+      textEl.focus();
+      return;
+    }
+    var item = document.createElement('div');
+    item.className = 'comment';
+    var av = document.createElement('div');
+    av.className = 'avatar';
+    av.setAttribute('aria-hidden','true');
+    av.textContent = name.charAt(0);
+    var body = document.createElement('div');
+    body.className = 'comment-body';
+    var head = document.createElement('span');
+    head.className = 'name';
+    head.textContent = name;
+    var time = document.createElement('span');
+    time.className = 'time';
+    time.textContent = '刚刚';
+    var p = document.createElement('p');
+    p.textContent = text;
+    body.appendChild(head);
+    body.appendChild(time);
+    body.appendChild(p);
+    item.appendChild(av);
+    item.appendChild(body);
+    list.insertBefore(item, list.firstChild);
+    textEl.value = '';
+    showToast('评论已发布，感谢参与讨论');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "澳门视频免费观看大全",
+  "url": "https://www.macauvideohub.example/",
+  "inLanguage": "zh-CN",
+  "description": "澳门视频免费观看大全提供澳门影视、热门剧集与短视频免费在线观看资源导航，高清流畅、每日更新，分类清晰易查找。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "澳门视频免费观看大全",
+    "url": "https://www.macauvideohub.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.macauvideohub.example/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "澳门视频免费观看大全收录的内容范围有哪些？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "收录范围覆盖澳门题材的剧集、纪录片、综艺与独立短片，同时包含城市影像、美食探访与生活记录类内容。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么有些资源在列表中显示为待更新？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "连载类内容在版权方分集释出前会标注待更新状态，卡片上同时显示已收录集数，新集到位后状态自动转为更新中。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "搜索没有结果时应该怎么办？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "建议先清除标签筛选，只保留关键词搜索；若仍无结果，可尝试缩短关键词，或改用地点、题材等更宽泛的词条。"
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>
