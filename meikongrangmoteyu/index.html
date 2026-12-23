@@ -1,0 +1,953 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美空_美空模特摄影平台_美空时尚艺人资讯</title>
+<meta name="description" content="美空是连接模特、摄影师与时尚品牌的创作平台，提供美空作品展示、拍摄合作、资讯栏目与创作者入驻服务。">
+<meta name="keywords" content="美空,美空模特,美空摄影,美空平台,美空时尚">
+<link rel="canonical" href="https://www.meikong.example/">
+<meta property="og:title" content="美空 · 模特摄影与时尚创作平台">
+<meta property="og:description" content="美空连接模特、摄影师与时尚品牌，让每一次拍摄灵感都被看见。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-2:#8b6cff;
+  --brand-soft:#efeaff;
+  --ink:#1d1b2e;
+  --ink-2:#4a4760;
+  --muted:#7c7896;
+  --line:#e4e0f5;
+  --bg:#f7f6fd;
+  --card:#ffffff;
+  --accent:#ff6b9a;
+  --ok:#17a673;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(40,30,90,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.35rem;letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 55%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(91,61,245,.35);
+}
+.logo span.logo-text{color:var(--ink)}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--muted);letter-spacing:.22em;line-height:1}
+.nav{display:flex;align-items:center;gap:.15rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+.nav a.active{color:var(--brand);font-weight:600}
+.header-actions{display:flex;align-items:center;gap:.5rem}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .5rem .35rem .85rem;
+}
+.search-box input{
+  border:none;background:none;outline:none;width:11rem;font-size:.9rem;color:var(--ink);
+  font-family:inherit;
+}
+.search-box input::placeholder{color:var(--muted)}
+.search-box button{
+  width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;transition:transform .2s,background .2s;
+}
+.search-box button:hover{background:var(--brand-2);transform:scale(1.06)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.6rem 1.15rem;border-radius:999px;font-size:.92rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(91,61,245,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(91,61,245,.36)}
+.btn-ghost{border:1px solid var(--line);background:#fff;color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.burger{display:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:#fff}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);margin:3.5px auto;border-radius:2px;transition:.25s}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(139,108,255,.22),transparent 60%),
+    radial-gradient(760px 420px at 92% 8%,rgba(255,107,154,.18),transparent 62%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.4rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-soft);color:var(--brand);
+  padding:.35rem .85rem;border-radius:999px;font-size:.8rem;font-weight:600;letter-spacing:.04em;
+}
+.hero h1{
+  font-size:clamp(2rem,1.2rem + 3.4vw,3.4rem);
+  line-height:1.22;margin:.9rem 0 .8rem;letter-spacing:-.01em;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(120deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{color:var(--ink-2);font-size:clamp(.98rem,.9rem + .35vw,1.08rem);max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem}
+.hero-stats div strong{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.8rem;color:var(--muted)}
+.hero-visual{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.hero-visual figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.hero-visual figure:first-child{grid-row:span 2}
+.hero-visual figure:nth-child(2){transform:translateY(1.1rem)}
+.hero-visual img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;transition:transform .5s ease}
+.hero-visual figure:hover img{transform:scale(1.05)}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:46rem;margin-bottom:1.6rem}
+.section-head .kicker{font-size:.78rem;letter-spacing:.18em;color:var(--brand);font-weight:700;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.5rem,1.1rem + 1.6vw,2.15rem);margin:.45rem 0 .6rem;line-height:1.3}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* ---------- features ---------- */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfc6ff}
+.card .icon{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-size:1.2rem;margin-bottom:.85rem;
+}
+.card h3{margin:.2rem 0 .45rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* ---------- works + filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.3rem}
+.tag{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.86rem;transition:.2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(91,61,245,.3)}
+.works-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.work:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.work .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:#eee}
+.work .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.work:hover .thumb img{transform:scale(1.07)}
+.work .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(29,27,46,.72);color:#fff;
+  font-size:.72rem;padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.work .body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work h3{margin:0;font-size:1.02rem;line-height:1.45}
+.work p{margin:0;color:var(--muted);font-size:.86rem}
+.work .meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.3rem}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.32rem;font-size:.82rem;color:var(--ink-2);
+  padding:.3rem .6rem;border-radius:999px;border:1px solid var(--line);transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);font-weight:600}
+.mini-btn.saved{background:#fff0f5;border-color:var(--accent);color:#c9265d;font-weight:600}
+.empty-tip{
+  display:none;padding:2.4rem 1rem;text-align:center;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ---------- story / split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.split h2{font-size:clamp(1.45rem,1.1rem + 1.4vw,2rem);line-height:1.32;margin:.4rem 0 .8rem}
+.split p{color:var(--ink-2)}
+.checklist{margin:1rem 0 0;display:grid;gap:.55rem}
+.checklist li{display:flex;gap:.6rem;font-size:.94rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";color:var(--brand);font-weight:800;flex:0 0 1.2rem;
+}
+
+/* ---------- news ---------- */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.news-item:hover{border-color:#cfc6ff;box-shadow:var(--shadow);transform:translateX(4px)}
+.news-date{
+  text-align:center;color:var(--brand);font-weight:700;line-height:1.1;
+  padding-right:.9rem;border-right:1px solid var(--line);
+}
+.news-date span{display:block;font-size:.7rem;color:var(--muted);font-weight:500}
+.news-item h3{margin:0 0 .25rem;font-size:1.02rem}
+.news-item p{margin:0;color:var(--ink-2);font-size:.9rem}
+.news-tag{font-size:.75rem;color:var(--brand);background:var(--brand-soft);padding:.2rem .65rem;border-radius:999px;white-space:nowrap}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.1rem;font-weight:600;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem;
+}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--ink-2);font-size:.93rem}
+.faq-a p{padding:0 1.1rem 1rem;margin:0}
+
+/* ---------- join / cta ---------- */
+.cta-band{
+  background:linear-gradient(135deg,#2a1f66,#5b3df5 60%,#8b6cff);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 20px 46px rgba(60,40,150,.28);
+}
+.cta-band h2{font-size:clamp(1.4rem,1.1rem + 1.3vw,2rem);margin:.3rem 0 .7rem}
+.cta-band p{color:rgba(255,255,255,.85);margin:0}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.4);color:#fff}
+.cta-band .btn-ghost:hover{background:#fff;color:var(--brand)}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+
+/* ---------- footer ---------- */
+.site-footer{background:#1a1730;color:#c9c5e2;padding:3rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em}
+.site-footer a{font-size:.9rem;color:#c9c5e2;transition:color .2s}
+.site-footer a:hover{color:#fff}
+.footer-links li{margin-bottom:.5rem}
+.footer-brand p{font-size:.9rem;color:#a7a2c6;max-width:24em}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8f8ab0;
+}
+
+/* ---------- toast / back to top ---------- */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#1a1730;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:120;
+  box-shadow:0 12px 30px rgba(20,15,50,.35);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(91,61,245,.4);opacity:0;pointer-events:none;transition:.28s;z-index:110;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* ---------- responsive ---------- */
+@media (min-width:1024px){
+  .hero-grid{gap:4rem}
+}
+@media (max-width:1024px){
+  .hero-grid,.split,.cta-band{grid-template-columns:1fr}
+  .hero-visual{order:-1;max-width:520px;margin-inline:auto}
+  .cta-band{text-align:left}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{
+    position:fixed;inset:64px 0 auto 0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;gap:.1rem;
+    box-shadow:0 18px 30px rgba(30,20,70,.1);
+    transform:translateY(-140%);opacity:0;pointer-events:none;transition:.3s ease;
+  }
+  .nav.open{transform:translateY(0);opacity:1;pointer-events:auto}
+  .nav a{padding:.75rem .8rem;border-radius:12px}
+  .burger{display:block}
+  .search-box input{width:8.5rem}
+  .header-actions .btn-primary{display:none}
+  .news-item{grid-template-columns:auto 1fr;gap:.8rem}
+  .news-tag{display:none}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div strong{font-size:1.2rem}
+}
+@media (max-width:520px){
+  .search-box{display:none}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-visual{grid-template-columns:1fr}
+  .hero-visual figure:first-child{grid-row:auto}
+  .hero-visual figure:nth-child(2){transform:none}
+  .logo small{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="美空 首页">
+      <span class="logo-mark" aria-hidden="true">美</span>
+      <span>
+        <span class="logo-text">美空</span>
+        <small>MEIKONG</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#about" class="active">关于美空</a>
+      <a href="#works">精选作品</a>
+      <a href="#story">创作故事</a>
+      <a href="#news">时尚资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">创作者入驻</a>
+    </nav>
+
+    <div class="header-actions">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <label class="sr-only" for="q">搜索美空作品</label>
+        <input id="q" type="search" name="q" placeholder="搜索作品 / 城市 / 风格" autocomplete="off">
+        <button type="submit" aria-label="搜索">⌕</button>
+      </form>
+      <a href="#join" class="btn btn-primary">免费入驻</a>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">✦ 模特 · 摄影 · 品牌创作</span>
+        <h1 id="heroTitle">美空，让<em>模特</em>与<em>摄影师</em>的每一次灵感都被看见</h1>
+        <p class="lead">美空是一个面向模特、摄影师、造型师与时尚品牌的创作展示平台。在这里，你可以发布个人作品集、寻找拍摄搭档、浏览高质量的美空摄影样片，也可以对接真实的商业拍摄需求，让专业能力变成可被检索、可被验证的个人名片。</p>
+        <div class="hero-cta">
+          <a href="#works" class="btn btn-primary">浏览美空精选作品</a>
+          <a href="#about" class="btn btn-ghost">了解平台机制</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>28.6万</strong><span>注册创作者</span></div>
+          <div><strong>142万</strong><span>累计作品数</span></div>
+          <div><strong>196</strong><span>覆盖城市</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <figure>
+          <img src="https://picsum.photos/seed/meikong-hero1/700/940" alt="美空模特在城市街头完成时尚主题拍摄" loading="eager" width="700" height="940">
+        </figure>
+        <figure>
+          <img src="https://picsum.photos/seed/meikong-hero2/600/700" alt="美空摄影师调试灯光准备棚拍人像" loading="lazy" width="600" height="700">
+        </figure>
+        <figure>
+          <img src="https://picsum.photos/seed/meikong-hero3/600/700" alt="美空造型师为模特整理妆发细节" loading="lazy" width="600" height="700">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / FEATURES -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About Meikong</span>
+        <h2 id="aboutTitle">美空在做什么：把零散的拍摄合作，变成可积累的职业信用</h2>
+        <p>过去，模特与摄影师的合作往往停留在私聊与临时约定里，作品散落在相册、社交动态和聊天记录中，难以沉淀。美空把这些内容结构化地留存下来，形成每个创作者都可以公开访问的作品档案，也让品牌方用更短的时间找到合适的人。</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">◈</div>
+          <h3>作品档案</h3>
+          <p>每一组上传的照片都会记录拍摄主题、造型风格、拍摄地与合作团队，形成可检索的美空模特作品档案，年代越久越有说服力。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>精准匹配</h3>
+          <p>美空摄影需求按照城市、身高、体型、风格标签与档期进行匹配，摄影师发布招募后，系统会把信息推送给条件相符的创作者。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✦</div>
+          <h3>创作曝光</h3>
+          <p>编辑每周挑选优质作品进入首页推荐位与专题合集，让新晋创作者也能凭借单组作品获得稳定的曝光机会。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◇</div>
+          <h3>版权保护</h3>
+          <p>作品上传即附带时间戳与使用范围声明，方便团队在二次传播、商业投放时确认授权边界，减少不必要的沟通成本。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◐</div>
+          <h3>线上协作</h3>
+          <p>从发布需求、确认档期到提交样片，整个流程都在美空页面内留下记录，多人参与的项目也能清楚地看到进度。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">❖</div>
+          <h3>成长路线</h3>
+          <p>平台提供新人引导、镜头表现建议与作品集编排思路，帮助刚入行的模特与摄影师判断下一步该拍什么、该补哪些短板。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Selected Works</span>
+        <h2 id="worksTitle">美空精选作品：来自不同城市的模特与摄影师</h2>
+        <p>下面这些作品由美空社区创作者发布，覆盖商业电商、时尚编辑、人像写真与品牌形象四类常用拍摄场景。使用上方标签可以快速筛选，点击卡片中的按钮可以点赞或收藏。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="作品分类筛选">
+        <button class="tag" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tag" data-filter="商业" aria-pressed="false">商业电商</button>
+        <button class="tag" data-filter="时尚" aria-pressed="false">时尚编辑</button>
+        <button class="tag" data-filter="人像" aria-pressed="false">人像写真</button>
+        <button class="tag" data-filter="品牌" aria-pressed="false">品牌形象</button>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+
+        <article class="work" data-cat="商业" data-title="上海 轻奢配饰 电商白底 模特">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/meikong-w1/720/540" alt="美空模特在上海影棚为轻奢配饰拍摄电商白底图" loading="lazy" width="720" height="540">
+            <span class="badge">商业电商</span>
+          </div>
+          <div class="body">
+            <h3>轻奢配饰 · 上海影棚电商图</h3>
+            <p>摄影师 林述 × 模特 苏砚，一次性完成 46 套配饰的上身图与静物对接。</p>
+            <div class="meta">
+              <button class="mini-btn like" data-count="128" aria-label="点赞该作品">♡ <span>128</span></button>
+              <button class="mini-btn save" aria-label="收藏该作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="时尚" data-title="成都 时装编辑 街头 大片">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/meikong-w2/720/540" alt="美空时尚编辑类街拍作品，模特穿廓形外套行走于成都街头" loading="lazy" width="720" height="540">
+            <span class="badge">时尚编辑</span>
+          </div>
+          <div class="body">
+            <h3>街头廓形 · 秋季时装编辑大片</h3>
+            <p>利用老城区自然光与建筑线条，呈现松弛而有张力的都市造型。</p>
+            <div class="meta">
+              <button class="mini-btn like" data-count="264" aria-label="点赞该作品">♡ <span>264</span></button>
+              <button class="mini-btn save" aria-label="收藏该作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="人像" data-title="杭州 自然光 人像 写真">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/meikong-w3/720/540" alt="美空摄影师在杭州西湖边用自然光拍摄模特人像写真" loading="lazy" width="720" height="540">
+            <span class="badge">人像写真</span>
+          </div>
+          <div class="body">
+            <h3>自然光人像 · 湖畔清晨</h3>
+            <p>清晨六点半的光线最柔和，模特状态放松，是这组写真最理想的拍摄窗口。</p>
+            <div class="meta">
+              <button class="mini-btn like" data-count="191" aria-label="点赞该作品">♡ <span>191</span></button>
+              <button class="mini-btn save" aria-label="收藏该作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="品牌" data-title="北京 品牌形象 组图 模特">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/meikong-w4/720/540" alt="美空模特为科技品牌拍摄形象宣传组图，场景为极简办公空间" loading="lazy" width="720" height="540">
+            <span class="badge">品牌形象</span>
+          </div>
+          <div class="body">
+            <h3>科技品牌形象 · 极简办公空间</h3>
+            <p>统一色温与留白节奏，让品牌视觉在官网与线下物料中保持一致。</p>
+            <div class="meta">
+              <button class="mini-btn like" data-count="87" aria-label="点赞该作品">♡ <span>87</span></button>
+              <button class="mini-btn save" aria-label="收藏该作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="商业" data-title="广州 美妆 电商 模特 棚拍">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/meikong-w5/720/540" alt="美空模特在广州影棚拍摄美妆产品电商图，特写展示妆容" loading="lazy" width="720" height="540">
+            <span class="badge">商业电商</span>
+          </div>
+          <div class="body">
+            <h3>美妆电商 · 高质感特写系列</h3>
+            <p>重点在于妆面质感与产品反光的处理，模特面部表情需要保持稳定。</p>
+            <div class="meta">
+              <button class="mini-btn like" data-count="342" aria-label="点赞该作品">♡ <span>342</span></button>
+              <button class="mini-btn save" aria-label="收藏该作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="人像" data-title="南京 胶片 情绪 人像">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/meikong-w6/720/540" alt="美空摄影用胶片拍摄情绪人像，模特在旧书店中低头沉思" loading="lazy" width="720" height="540">
+            <span class="badge">人像写真</span>
+          </div>
+          <div class="body">
+            <h3>胶片情绪 · 旧书店午后</h3>
+            <p>胶片独有的颗粒与色调，让这组人像在社交平台上保持了很长的生命周期。</p>
+            <div class="meta">
+              <button class="mini-btn like" data-count="156" aria-label="点赞该作品">♡ <span>156</span></button>
+              <button class="mini-btn save" aria-label="收藏该作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="时尚" data-title="深圳 机能风 模特 外景">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/meikong-w7/720/540" alt="美空模特在深圳海边拍摄机能风时尚组图，风吹动衣角" loading="lazy" width="720" height="540">
+            <span class="badge">时尚编辑</span>
+          </div>
+          <div class="body">
+            <h3>机能风外景 · 海边风场</h3>
+            <p>借助自然风力完成服装的动态表现，减少后期合成，画面更有真实感。</p>
+            <div class="meta">
+              <button class="mini-btn like" data-count="219" aria-label="点赞该作品">♡ <span>219</span></button>
+              <button class="mini-btn save" aria-label="收藏该作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="品牌" data-title="武汉 生活方式 品牌 模特">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/meikong-w8/720/540" alt="美空模特为生活方式品牌拍摄居家场景宣传照" loading="lazy" width="720" height="540">
+            <span class="badge">品牌形象</span>
+          </div>
+          <div class="body">
+            <h3>生活方式品牌 · 居家场景</h3>
+            <p>场景搭建与模特状态同样重要，自然的动作比摆拍更容易传递品牌温度。</p>
+            <div class="meta">
+              <button class="mini-btn like" data-count="103" aria-label="点赞该作品">♡ <span>103</span></button>
+              <button class="mini-btn save" aria-label="收藏该作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到符合条件的作品，换个标签或搜索词试试。</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap split">
+      <figure>
+        <img src="https://picsum.photos/seed/meikong-story/900/680" alt="美空创作团队在拍摄现场沟通灯光与构图方案" loading="lazy" width="900" height="680">
+      </figure>
+      <div>
+        <span class="kicker">Behind The Lens</span>
+        <h2 id="storyTitle">一组好作品，往往在按下快门之前就已经决定</h2>
+        <p>在美空平台上受到欢迎的作品，很少是随机拍出来的。摄影师会先明确主题和画面比例，模特提前熟悉服装与动作方向，造型师根据光线条件调整妆发层次。三方在同一套视觉目标下工作，最终成片才会显得统一、耐看。</p>
+        <p>美空把这些经验沉淀成一份拍摄前的沟通清单，团队可以直接在项目里填写并同步，避免现场反复修改。</p>
+        <ul class="checklist">
+          <li>明确主题关键词与参考片方向，避免多人理解偏差</li>
+          <li>确认拍摄光线类型，自然光与外拍补光需要不同的模特表现节奏</li>
+          <li>提前沟通服装数量与换装时间，合理分配每个造型的拍摄时长</li>
+          <li>约定成片交付张数与修图风格，减少后期返工</li>
+          <li>确认使用范围与授权期限，方便双方后续二次合作</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Editorial</span>
+        <h2 id="newsTitle">美空时尚资讯与平台动态</h2>
+        <p>汇集行业观察、平台活动与创作者访谈，帮助你了解当下模特与摄影领域的真实变化。</p>
+      </div>
+
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">02<span>12月</span></div>
+          <div>
+            <h3>美空年度创作者榜单发布，新人摄影师占比明显提升</h3>
+            <p>榜单以作品完播率、合作完成度与客户评价综合计算，今年共有 120 位创作者进入推荐名单，其中入行不足两年的摄影师占到三成以上。</p>
+          </div>
+          <span class="news-tag">平台动态</span>
+        </article>
+
+        <article class="news-item">
+          <div class="news-date">26<span>11月</span></div>
+          <div>
+            <h3>品牌方更看重“稳定输出”，模特作品集结构正在改变</h3>
+            <p>从近一年的拍摄需求看，品牌方对单组作品的精致程度要求趋于稳定，反而更关注模特在不同风格中的可塑性，连续三到五组风格差异明显的作品更容易获得邀约。</p>
+          </div>
+          <span class="news-tag">行业观察</span>
+        </article>
+
+        <article class="news-item">
+          <div class="news-date">14<span>11月</span></div>
+          <div>
+            <h3>创作者访谈：从零开始搭建美空作品集的三个学期</h3>
+            <p>摄影师范予分享了她的成长路径：先用单一场景练光位，再逐步加入服装与道具，最后尝试完整的故事线，每完成一组就复盘一次问题清单。</p>
+          </div>
+          <span class="news-tag">人物访谈</span>
+        </article>
+
+        <article class="news-item">
+          <div class="news-date">05<span>11月</span></div>
+          <div>
+            <h3>美空城市摄影周启动，覆盖十座城市的免费开放日</h3>
+            <p>活动期间开放合作影棚与部分外景场地，创作者可以预约入场拍摄，平台提供灯光设备清单与现场技术指导。</p>
+          </div>
+          <span class="news-tag">活动</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于美空的常见问题</h2>
+        <p>如果你刚开始接触这个平台，下面这些问题也许能帮你少走一些弯路。</p>
+      </div>
+
+      <div class="faq" id="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在美空发布作品需要付费吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>个人创作者的基础作品集展示、标签管理与合作沟通均为免费。平台仅在部分推广位与商业承接服务上收取少量费用，具体以页面说明为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">模特没有专业经历可以入驻美空吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。美空支持新人在指导下上传练习作品，只要能说明拍摄主题与参与角色即可。平台更看重持续更新的意愿，而不是入行年限。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">平台如何判断一组作品的完成度？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主要参考画面一致性、主题表达、技术完成度与团队信息完整度四个方面。信息填写完整的作品在推荐排序中会获得更高的权重。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">合作产生纠纷时，美空提供什么帮助？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>平台会保留双方在项目中的沟通记录与交付节点，可协助核实事实并提供调解建议。涉及版权与费用的问题，建议在拍摄前用平台提供的授权说明模板进行确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何让自己的作品进入精选推荐？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>编辑团队每周会从新发布作品中挑选。判断标准包括主题明确、画面干净、团队信息如实填写。持续输出同一方向的高质量作品，比单次高投入更容易被注意到。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#fff">✦ Join Meikong</span>
+          <h2 id="joinTitle">现在开始，建立属于你的美空作品档案</h2>
+          <p>无论你是刚起步的模特、接商业任务的摄影师，还是需要为品牌找到合适面孔的团队，都可以在美空找到对应的入口。上传第一组作品，通常只需要十分钟。</p>
+          <div class="cta-actions">
+            <button class="btn btn-ghost" id="copyLink" type="button">复制页面链接</button>
+            <button class="btn btn-ghost" id="shareTip" type="button">分享给拍摄搭档</button>
+          </div>
+        </div>
+        <div>
+          <ul class="checklist" style="gap:.9rem">
+            <li style="color:rgba(255,255,255,.9)">免费创建作品集，支持多城市多风格分类</li>
+            <li style="color:rgba(255,255,255,.9)">按条件接收拍摄需求，档期一目了然</li>
+            <li style="color:rgba(255,255,255,.9)">作品版权说明模板，合作边界更清晰</li>
+            <li style="color:rgba(255,255,255,.9)">新人引导内容，帮你决定下一步拍什么</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>美空 MEIKONG</h4>
+        <p>美空是面向模特、摄影师与时尚品牌的创作平台，让专业能力沉淀为可持续积累的作品档案，让每一次拍摄合作都有据可循。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="footer-links">
+          <li><a href="#about">关于美空</a></li>
+          <li><a href="#works">精选作品</a></li>
+          <li><a href="#story">创作故事</a></li>
+          <li><a href="#news">时尚资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>创作者服务</h4>
+        <ul class="footer-links">
+          <li><a href="#join">模特入驻</a></li>
+          <li><a href="#join">摄影师入驻</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#works">作品上传规范</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与说明</h4>
+        <ul class="footer-links">
+          <li><a href="#faq">版权说明</a></li>
+          <li><a href="#faq">合作流程</a></li>
+          <li><a href="#join">商务合作</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 美空 MEIKONG · 模特摄影与时尚创作平台</span>
+      <span>页面内容用于展示美空平台的服务与作品生态</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "美空",
+  "alternateName": "MEIKONG",
+  "url": "https://www.meikong.example/",
+  "description": "美空是连接模特、摄影师与时尚品牌的创作平台，提供作品展示、拍摄合作与创作者入驻服务。",
+  "foundingDate": "2015",
+  "areaServed": "中国",
+  "sameAs": [
+    "https://www.meikong.example/"
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "美空",
+  "url": "https://www.meikong.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.meikong.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"在美空发布作品需要付费吗？","acceptedAnswer":{"@type":"Answer","text":"个人创作者的基础作品集展示、标签管理与合作沟通均为免费，平台仅在部分推广位与商业承接服务上收取费用。"}},
+    {"@type":"Question","name":"模特没有专业经历可以入驻美空吗？","acceptedAnswer":{"@type":"Answer","text":"可以。美空支持新人在指导下上传练习作品，只要能说明拍摄主题与参与角色即可。"}},
+    {"@type":"Question","name":"平台如何判断一组作品的完成度？","acceptedAnswer":{"@type":"Answer","text":"主要参考画面一致性、主题表达、技术完成度与团队信息完整度四个方面。"}},
+    {"@type":"Question","name":"如何让自己的作品进入精选推荐？","acceptedAnswer":{"@type":"Answer","text":"编辑团队每周从新发布作品中挑选，主题明确、画面干净且团队信息如实填写的作品更容易被注意到。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 2. 标签筛选 */
+  var filterBar = document.getElementById('filterBar');
+  var works = Array.prototype.slice.call(document.querySelectorAll('#worksGrid .work'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var shown = 0;
+    works.forEach(function(w){
+      var catOk = (currentCat === 'all') || (w.getAttribute('data-cat') === currentCat);
+      var title = (w.getAttribute('data-title') || '') + ' ' + w.textContent;
+      var qOk = !currentQuery || title.toLowerCase().indexOf(currentQuery.toLowerCase()) > -1;
+      var show = catOk && qOk;
+      w.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    filterBar.querySelectorAll('.tag').forEach(function(t){ t.setAttribute('aria-pressed','false'); });
+    btn.setAttribute('aria-pressed','true');
+    currentCat = btn.getAttribute('data-filter');
+    applyFilter();
+  });
+
+  /* 3. 搜索前端过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var qInput = document.getElementById('q');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    currentQuery = qInput.value.trim();
+    applyFilter();
+    if(currentQuery){
+      document.getElementById('works').scrollIntoView({behavior:'smooth'});
+      var shown = works.filter(function(w){ return w.style.display !== 'none'; }).length;
+      toast(shown ? '找到 ' + shown + ' 组与“' + currentQuery + '”相关的作品' : '未找到相关作品，请更换关键词');
+    } else {
+      toast('已显示全部作品');
+    }
+  });
+  qInput.addEventListener('input', function(){
+    currentQuery = qInput.value.trim();
+    applyFilter();
+  });
+
+  /* 4. 点赞与收藏 */
+  document.getElementById('worksGrid').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var num = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var liked = likeBtn.classList.toggle('liked');
+      num = liked ? num + 1 : num - 1;
+      likeBtn.setAttribute('data-count', num);
+      likeBtn.querySelector('span').textContent = num;
+      likeBtn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      likeBtn.setAttribute('aria-label', liked ? '取消点赞' : '点赞该作品');
+      toast(liked ? '已点赞这组作品' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      saveBtn.setAttribute('aria-label', saved ? '取消收藏' : '收藏该作品');
+      toast(saved ? '已加入你的收藏夹' : '已取消收藏');
+    }
+  });
+
+  /* 5. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var panel = item.querySelector('.faq-a');
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(o){
+        o.classList.remove('open');
+        o.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        o.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!open){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 6. 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    function done(msg){ toast(msg); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ done('页面链接已复制到剪贴板'); }, function(){ done('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done('页面链接已复制到剪贴板'); }
+      catch(err){ done('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 7. 分享提示 */
+  document.getElementById('shareTip').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'美空 · 模特摄影与时尚创作平台', url: location.href}).catch(function(){});
+    } else {
+      toast('可通过复制页面链接分享给拍摄搭档');
+    }
+  });
+
+  /* 8. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
